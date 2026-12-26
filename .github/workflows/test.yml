@@ -1,0 +1,47 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  pytest:
+    name: Unit tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install test dependencies
+        run: pip install pandas pdfplumber openpyxl python-docx python-dotenv pytest
+      # Tests that need the raw DGCA PDFs skip themselves, because source files are not in the repo.
+      - name: Run pytest
+        run: python -m pytest -q
+
+  dbt-build:
+    name: dbt models and tests (DuckDB)
+    runs-on: ubuntu-latest
+    env:
+      DO_NOT_TRACK: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dbt and DuckDB
+        run: pip install "dbt-duckdb>=1.8" "duckdb>=1.0"
+      # answer_key/ holds the reference output of the pipeline, so no raw files are needed here.
+      - name: Load reference tables into DuckDB
+        run: |
+          mkdir -p data/processed
+          cp answer_key/*.csv data/processed/
+          python scripts/load_duckdb.py
+      - name: Build models and run dbt tests
+        run: |
+          cp dbt/profiles.yml.example dbt/profiles.yml
+          cd dbt
+          dbt build --target duckdb_dev --profiles-dir .
