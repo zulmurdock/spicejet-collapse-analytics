@@ -1,0 +1,17 @@
+event_date,date_precision,category,event,sources,verified
+2023-04-01,month,lessor,Willis Lease Finance refiles insolvency petition against SpiceJet at NCLT after withdrawing the first in March 2023,ch-aviation; Business Standard,TRUE
+2023-12-04,day,lessor,NCLT dismisses Willis Lease Finance insolvency petition against SpiceJet as not maintainable,ch-aviation; PTI (Deccan Herald); LiveLaw,TRUE
+28-04-2023,day,lessor,Aircastle files insolvency petition against SpiceJet at NCLT,Business Standard; ch-aviation,TRUE
+02-05-2023,day,industry,Go First files for voluntary insolvency and cancels flights from 3 May,Deccan Herald; Business Today; ch-aviation,TRUE
+10-05-2023,day,industry,NCLT admits Go First insolvency application,Deccan Herald; ch-aviation,TRUE
+01-10-2024,day,industry,AIX Connect merged into Air India Express,Air India press release; Business Standard,TRUE
+12-11-2024,day,industry,Vistara merged into Air India,Air India press release; Tata,TRUE
+01-10-2025,month,industry,Flybig grounded (no flights since Oct 2025; operator certificate reported expired 13 Dec 2025),Wikipedia only: needs a second source,FALSE
+02-12-2026,day,legal,UK High Court judgment against SpiceJet in ICBC Leasing case (company notes say summary judgment 3 Dec),Trak.in; Khaleej Times; Aerocorner,TRUE
+05-12-2026,day,operations,SpiceJet pauses all scheduled flights (planned 5 to 10 Dec),Reuters via NST; Trak.in; Business Standard,TRUE
+05-12-2026,day,financial,Auditor Kalyaniwalla and Mistry resigns effective 5 Dec (disclosed to BSE 7 Dec),Travel Extra; International Finance,TRUE
+06-12-2026,day,financial,FY26 results with auditor disclaimer of opinion and going concern doubt,Khaleej Times; Reuters via NST,TRUE
+10-12-2026,day,market,BSE suspends trading in SpiceJet shares over overdue results,International Finance; Business Standard,TRUE
+10-12-2026,day,operations,Scheduled flight cancellation extended to 17 Dec,Business Standard,FALSE
+13-12-2026,day,financial,SRGA and Co appointed statutory auditor (effective date),International Finance only,FALSE
+15-12-2026,on_or_before,operations,Flight halt extended again to 31 Dec; SAT dismisses SpiceJet appeal against trading suspension,International Finance; Siasat,TRUE

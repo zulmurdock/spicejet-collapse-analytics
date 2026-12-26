@@ -1,0 +1,76 @@
+version: 2
+
+models:
+  - name: dim_airline
+    description: One row per airline (names from the airline_map seed).
+    columns:
+      - name: airline
+        tests: [unique, not_null]
+
+  - name: dim_month
+    description: One row per month in the DGCA data, with Indian fiscal year (April to March).
+    columns:
+      - name: month_start
+        tests: [unique, not_null]
+
+  - name: fct_airline_month
+    description: >
+      One row per airline per month. Market share, passengers, load factor and operations.
+      OTP is measured at a different number of airports in different years (otp_airports).
+    columns:
+      - name: month_start
+        tests:
+          - not_null
+          - relationships: {to: ref('dim_month'), field: month_start}
+      - name: airline
+        tests:
+          - not_null
+          - relationships: {to: ref('dim_airline'), field: airline}
+      - name: market_share_pct
+        tests: [not_null]
+      - name: load_factor_pct
+        description: Passenger load factor in percent. Some airlines have gaps in some months.
+
+  - name: fct_group_month
+    description: One row per airline group per month (Air India Group combines Air India, Vistara and AIX Connect).
+    columns:
+      - name: month_start
+        tests: [not_null]
+
+  - name: fct_industry_month
+    description: >
+      One row per month. otp_pct_weighted is a proxy (passenger-weighted OTP of reporting airlines),
+      because DGCA publishes no industry-wide OTP.
+    columns:
+      - name: month_start
+        tests: [unique, not_null]
+      - name: total_pax_lakh
+        tests: [not_null]
+
+  - name: fct_spicejet_operations_month
+    description: SpiceJet domestic scheduled traffic from its own Excel files next to DGCA's PDF figures.
+    columns:
+      - name: month_start
+        tests: [unique, not_null]
+
+  - name: fct_financials_annual
+    description: >
+      SpiceJet annual financials in INR crore with computed ratios. cost_lines_regrouped marks years where
+      Screener regrouped cost lines (FY26): compare individual cost lines across that break with care.
+    columns:
+      - name: period_end
+        tests: [unique, not_null]
+      - name: sales
+        tests: [not_null]
+
+  - name: fct_financials_quarterly
+    description: SpiceJet quarterly P&L in INR crore.
+    columns:
+      - name: period_end
+        tests: [unique, not_null]
+
+  - name: mart_spicejet_vs_peers
+    description: Main dashboard table. One row per month, SpiceJet vs IndiGo, Air India Group and the industry.
+    columns:
+      - name: month_start
+        tests: [unique, not_null]

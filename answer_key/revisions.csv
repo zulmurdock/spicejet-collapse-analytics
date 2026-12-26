@@ -1,0 +1,8 @@
+month_start,airline,n_reports,pax_lakh_min,pax_lakh_max,table
+2025-03-01,Alliance Air,10.0,0.78,0.8,market_share
+2025-03-01,Air India Group,10.0,38.78,38.8,market_share
+2025-03-01,IndiGo,10.0,93.09,93.1,market_share
+2025-03-01,Flybig,10.0,0.0,0.01,market_share
+2025-03-01,Fly91,10.0,0.1,0.12,market_share
+2025-03-01,IndiaOne Air,10.0,0.0,0.03,market_share
+2025-03-01,Star Air,10.0,0.6,0.61,market_share

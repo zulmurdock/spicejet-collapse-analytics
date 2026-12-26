@@ -1,0 +1,19 @@
+# Copy this file to dbt/profiles.yml (it is git-ignored, so credentials never reach GitHub).
+# Passwords come from environment variables, set from your .env file.
+spicejet:
+  target: snowflake          # change to `snowflake` once Snowflake is set up
+  outputs:
+    duckdb_dev:               # free, local, for practising
+      type: duckdb
+      path: ../data/local.duckdb
+      schema: main
+    snowflake:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"
+      user: "{{ env_var('SNOWFLAKE_USER') }}"
+      password: "{{ env_var('SNOWFLAKE_PASSWORD') }}"
+      role: SPICEJET_LOADER
+      warehouse: SPICEJET_WH
+      database: SPICEJET
+      schema: ANALYTICS          # base schema; models override with STAGING / MARTS
+      threads: 4

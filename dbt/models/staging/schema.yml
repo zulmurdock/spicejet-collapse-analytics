@@ -1,0 +1,29 @@
+version: 2
+
+models:
+  - name: stg_dgca_market_share
+    columns:
+      - name: month_start
+        tests: [not_null]
+      - name: airline
+        tests: [not_null]
+      - name: market_share_pct
+        tests: [not_null]
+  - name: stg_dgca_ops
+    columns:
+      - name: metric
+        tests:
+          - accepted_values:
+              values: [otp_pct, cancellation_rate_pct, delay_over_2h_pct, complaints_per_10k_pax]
+  - name: stg_spicejet_traffic
+    columns:
+      - name: segment
+        tests:
+          - accepted_values:
+              values: [scheduled_domestic, scheduled_international, nonscheduled_domestic, nonscheduled_international]
+  - name: stg_screener_financials
+    columns:
+      - name: statement
+        tests:
+          - accepted_values:
+              values: [annual_pnl, quarterly_pnl, balance_sheet, cash_flow, market]

@@ -1,0 +1,16 @@
+check,passed,detail
+market share: all 34 months present,True,missing: []
+load factor: all 34 months present,True,missing: []
+ops: all months present,True,missing: []
+market share: no duplicate month+airline,True,0 duplicates
+load factor: no duplicate month+airline,True,0 duplicates
+market share: monthly total between 98.5 and 101.5,True,"min 99.9, max 100.1; bad months: []"
+market share: printed share matches pax/total (max gap 0.3 points),True,worst gap 0.05
+"SpiceJet passengers: DGCA report vs SpiceJet Excel (max gap 3,000)",True,"34 months compared, worst gap 1,610"
+SpiceJet load factor: DGCA report vs Excel (max gap 0.15 points),True,worst gap 0.05
+ops: SpiceJet cancellation_rate_pct in every month,True,missing: []
+ops: SpiceJet otp_pct in every month,True,missing: []
+SpiceJet FY2024-25 passengers: handbook vs sum of months (within 1%),True,"handbook 5,305,995 vs months 5,306,000 (0.00%)"
+SpiceJet FY2025-26 passengers: handbook vs sum of months (within 1%),True,"handbook 4,962,484 vs months 4,962,000 (0.01%)"
+Screener: liabilities = assets every year (gap under 1),True,worst gap 0.00
+Screener: FY26 net profit = sum of 4 quarters (gap under 1),True,gap 0.00

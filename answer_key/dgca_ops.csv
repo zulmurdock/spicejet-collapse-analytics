@@ -1,0 +1,965 @@
+month_start,airline,airline_group,metric,value,otp_airports,source_file
+2024-01-01,AIX Connect,Air India Group,cancellation_rate_pct,1.24,,dgca_traffic_2024_01.pdf
+2024-01-01,Air India,Air India Group,cancellation_rate_pct,2.06,,dgca_traffic_2024_01.pdf
+2024-01-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.17,,dgca_traffic_2024_01.pdf
+2024-01-01,Alliance Air,Alliance Air,cancellation_rate_pct,2.95,,dgca_traffic_2024_01.pdf
+2024-01-01,Flybig,Flybig,cancellation_rate_pct,11.76,,dgca_traffic_2024_01.pdf
+2024-01-01,IndiGo,IndiGo,cancellation_rate_pct,5.0,,dgca_traffic_2024_01.pdf
+2024-01-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,4.49,,dgca_traffic_2024_01.pdf
+2024-01-01,Industry,Industry,cancellation_rate_pct,3.67,,dgca_traffic_2024_01.pdf
+2024-01-01,SpiceJet,SpiceJet,cancellation_rate_pct,3.48,,dgca_traffic_2024_01.pdf
+2024-01-01,Star Air,Star Air,cancellation_rate_pct,0.69,,dgca_traffic_2024_01.pdf
+2024-01-01,Vistara,Air India Group,cancellation_rate_pct,0.86,,dgca_traffic_2024_01.pdf
+2024-01-01,AIX Connect,Air India Group,complaints_per_10k_pax,0.2,,dgca_traffic_2024_01.pdf
+2024-01-01,Air India,Air India Group,complaints_per_10k_pax,0.7,,dgca_traffic_2024_01.pdf
+2024-01-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.4,,dgca_traffic_2024_01.pdf
+2024-01-01,Alliance Air,Alliance Air,complaints_per_10k_pax,4.9,,dgca_traffic_2024_01.pdf
+2024-01-01,Flybig,Flybig,complaints_per_10k_pax,238.1,,dgca_traffic_2024_01.pdf
+2024-01-01,IndiGo,IndiGo,complaints_per_10k_pax,0.1,,dgca_traffic_2024_01.pdf
+2024-01-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,203.2,,dgca_traffic_2024_01.pdf
+2024-01-01,Industry,Industry,complaints_per_10k_pax,0.56,,dgca_traffic_2024_01.pdf
+2024-01-01,SpiceJet,SpiceJet,complaints_per_10k_pax,5.0,,dgca_traffic_2024_01.pdf
+2024-01-01,Star Air,Star Air,complaints_per_10k_pax,3.6,,dgca_traffic_2024_01.pdf
+2024-01-01,Vistara,Air India Group,complaints_per_10k_pax,0.0,,dgca_traffic_2024_01.pdf
+2024-01-01,AIX Connect,Air India Group,otp_pct,59.8,4.0,dgca_traffic_2024_01.pdf
+2024-01-01,Air India,Air India Group,otp_pct,47.6,4.0,dgca_traffic_2024_01.pdf
+2024-01-01,Akasa Air,Akasa Air,otp_pct,71.8,4.0,dgca_traffic_2024_01.pdf
+2024-01-01,Alliance Air,Alliance Air,otp_pct,51.0,4.0,dgca_traffic_2024_01.pdf
+2024-01-01,IndiGo,IndiGo,otp_pct,60.3,4.0,dgca_traffic_2024_01.pdf
+2024-01-01,SpiceJet,SpiceJet,otp_pct,37.9,4.0,dgca_traffic_2024_01.pdf
+2024-01-01,Vistara,Air India Group,otp_pct,67.8,4.0,dgca_traffic_2024_01.pdf
+2024-02-01,AIX Connect,Air India Group,cancellation_rate_pct,0.64,,dgca_traffic_2024_02.pdf
+2024-02-01,Air India,Air India Group,cancellation_rate_pct,0.62,,dgca_traffic_2024_02.pdf
+2024-02-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.3,,dgca_traffic_2024_02.pdf
+2024-02-01,Alliance Air,Alliance Air,cancellation_rate_pct,3.83,,dgca_traffic_2024_02.pdf
+2024-02-01,Flybig,Flybig,cancellation_rate_pct,7.41,,dgca_traffic_2024_02.pdf
+2024-02-01,IndiGo,IndiGo,cancellation_rate_pct,0.84,,dgca_traffic_2024_02.pdf
+2024-02-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,3.18,,dgca_traffic_2024_02.pdf
+2024-02-01,Industry,Industry,cancellation_rate_pct,0.9,,dgca_traffic_2024_02.pdf
+2024-02-01,SpiceJet,SpiceJet,cancellation_rate_pct,1.54,,dgca_traffic_2024_02.pdf
+2024-02-01,Star Air,Star Air,cancellation_rate_pct,0.6,,dgca_traffic_2024_02.pdf
+2024-02-01,Vistara,Air India Group,cancellation_rate_pct,0.58,,dgca_traffic_2024_02.pdf
+2024-02-01,Zoom Air,Zoom Air,cancellation_rate_pct,7.69,,dgca_traffic_2024_02.pdf
+2024-02-01,AIX Connect,Air India Group,complaints_per_10k_pax,0.1,,dgca_traffic_2024_02.pdf
+2024-02-01,Air India,Air India Group,complaints_per_10k_pax,1.5,,dgca_traffic_2024_02.pdf
+2024-02-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.5,,dgca_traffic_2024_02.pdf
+2024-02-01,Alliance Air,Alliance Air,complaints_per_10k_pax,3.9,,dgca_traffic_2024_02.pdf
+2024-02-01,Flybig,Flybig,complaints_per_10k_pax,82.9,,dgca_traffic_2024_02.pdf
+2024-02-01,IndiGo,IndiGo,complaints_per_10k_pax,0.1,,dgca_traffic_2024_02.pdf
+2024-02-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,97.0,,dgca_traffic_2024_02.pdf
+2024-02-01,Industry,Industry,complaints_per_10k_pax,0.63,,dgca_traffic_2024_02.pdf
+2024-02-01,SpiceJet,SpiceJet,complaints_per_10k_pax,5.0,,dgca_traffic_2024_02.pdf
+2024-02-01,Star Air,Star Air,complaints_per_10k_pax,2.8,,dgca_traffic_2024_02.pdf
+2024-02-01,Vistara,Air India Group,complaints_per_10k_pax,0.0,,dgca_traffic_2024_02.pdf
+2024-02-01,Zoom Air,Zoom Air,complaints_per_10k_pax,0.0,,dgca_traffic_2024_02.pdf
+2024-02-01,AIX Connect,Air India Group,otp_pct,73.5,4.0,dgca_traffic_2024_02.pdf
+2024-02-01,Air India,Air India Group,otp_pct,56.4,4.0,dgca_traffic_2024_02.pdf
+2024-02-01,Akasa Air,Akasa Air,otp_pct,72.9,4.0,dgca_traffic_2024_02.pdf
+2024-02-01,Alliance Air,Alliance Air,otp_pct,48.3,4.0,dgca_traffic_2024_02.pdf
+2024-02-01,IndiGo,IndiGo,otp_pct,72.7,4.0,dgca_traffic_2024_02.pdf
+2024-02-01,SpiceJet,SpiceJet,otp_pct,59.1,4.0,dgca_traffic_2024_02.pdf
+2024-02-01,Vistara,Air India Group,otp_pct,67.4,4.0,dgca_traffic_2024_02.pdf
+2024-03-01,AIX Connect,Air India Group,cancellation_rate_pct,0.67,,dgca_traffic_2024_03.pdf
+2024-03-01,Air India,Air India Group,cancellation_rate_pct,0.36,,dgca_traffic_2024_03.pdf
+2024-03-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.0,,dgca_traffic_2024_03.pdf
+2024-03-01,Alliance Air,Alliance Air,cancellation_rate_pct,4.28,,dgca_traffic_2024_03.pdf
+2024-03-01,Fly91,Fly91,cancellation_rate_pct,5.0,,dgca_traffic_2024_03.pdf
+2024-03-01,Flybig,Flybig,cancellation_rate_pct,9.27,,dgca_traffic_2024_03.pdf
+2024-03-01,IndiGo,IndiGo,cancellation_rate_pct,0.33,,dgca_traffic_2024_03.pdf
+2024-03-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,0.56,,dgca_traffic_2024_03.pdf
+2024-03-01,Industry,Industry,cancellation_rate_pct,0.63,,dgca_traffic_2024_03.pdf
+2024-03-01,SpiceJet,SpiceJet,cancellation_rate_pct,0.99,,dgca_traffic_2024_03.pdf
+2024-03-01,Star Air,Star Air,cancellation_rate_pct,0.56,,dgca_traffic_2024_03.pdf
+2024-03-01,Vistara,Air India Group,cancellation_rate_pct,1.56,,dgca_traffic_2024_03.pdf
+2024-03-01,Zoom Air,Zoom Air,cancellation_rate_pct,0.0,,dgca_traffic_2024_03.pdf
+2024-03-01,AIX Connect,Air India Group,complaints_per_10k_pax,0.1,,dgca_traffic_2024_03.pdf
+2024-03-01,Air India,Air India Group,complaints_per_10k_pax,1.3,,dgca_traffic_2024_03.pdf
+2024-03-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.4,,dgca_traffic_2024_03.pdf
+2024-03-01,Alliance Air,Alliance Air,complaints_per_10k_pax,4.2,,dgca_traffic_2024_03.pdf
+2024-03-01,Fly91,Fly91,complaints_per_10k_pax,14.8,,dgca_traffic_2024_03.pdf
+2024-03-01,Flybig,Flybig,complaints_per_10k_pax,31.0,,dgca_traffic_2024_03.pdf
+2024-03-01,IndiGo,IndiGo,complaints_per_10k_pax,0.1,,dgca_traffic_2024_03.pdf
+2024-03-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,103.1,,dgca_traffic_2024_03.pdf
+2024-03-01,Industry,Industry,complaints_per_10k_pax,0.55,,dgca_traffic_2024_03.pdf
+2024-03-01,SpiceJet,SpiceJet,complaints_per_10k_pax,3.7,,dgca_traffic_2024_03.pdf
+2024-03-01,Star Air,Star Air,complaints_per_10k_pax,2.8,,dgca_traffic_2024_03.pdf
+2024-03-01,Vistara,Air India Group,complaints_per_10k_pax,0.0,,dgca_traffic_2024_03.pdf
+2024-03-01,Zoom Air,Zoom Air,complaints_per_10k_pax,0.0,,dgca_traffic_2024_03.pdf
+2024-03-01,AIX Connect,Air India Group,otp_pct,83.0,4.0,dgca_traffic_2024_03.pdf
+2024-03-01,Air India,Air India Group,otp_pct,71.9,4.0,dgca_traffic_2024_03.pdf
+2024-03-01,Akasa Air,Akasa Air,otp_pct,84.5,4.0,dgca_traffic_2024_03.pdf
+2024-03-01,Alliance Air,Alliance Air,otp_pct,48.6,4.0,dgca_traffic_2024_03.pdf
+2024-03-01,IndiGo,IndiGo,otp_pct,81.3,4.0,dgca_traffic_2024_03.pdf
+2024-03-01,SpiceJet,SpiceJet,otp_pct,63.6,4.0,dgca_traffic_2024_03.pdf
+2024-03-01,Vistara,Air India Group,otp_pct,76.6,4.0,dgca_traffic_2024_03.pdf
+2024-04-01,AIX Connect,Air India Group,cancellation_rate_pct,0.55,,dgca_traffic_2024_04.pdf
+2024-04-01,Air India,Air India Group,cancellation_rate_pct,0.21,,dgca_traffic_2024_04.pdf
+2024-04-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.03,,dgca_traffic_2024_04.pdf
+2024-04-01,Alliance Air,Alliance Air,cancellation_rate_pct,3.99,,dgca_traffic_2024_04.pdf
+2024-04-01,Fly91,Fly91,cancellation_rate_pct,0.0,,dgca_traffic_2024_04.pdf
+2024-04-01,Flybig,Flybig,cancellation_rate_pct,10.0,,dgca_traffic_2024_04.pdf
+2024-04-01,IndiGo,IndiGo,cancellation_rate_pct,0.47,,dgca_traffic_2024_04.pdf
+2024-04-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,9.55,,dgca_traffic_2024_04.pdf
+2024-04-01,Industry,Industry,cancellation_rate_pct,0.8,,dgca_traffic_2024_04.pdf
+2024-04-01,SpiceJet,SpiceJet,cancellation_rate_pct,1.48,,dgca_traffic_2024_04.pdf
+2024-04-01,Star Air,Star Air,cancellation_rate_pct,0.34,,dgca_traffic_2024_04.pdf
+2024-04-01,Vistara,Air India Group,cancellation_rate_pct,2.4,,dgca_traffic_2024_04.pdf
+2024-04-01,Zoom Air,Zoom Air,cancellation_rate_pct,0.0,,dgca_traffic_2024_04.pdf
+2024-04-01,AIX Connect,Air India Group,complaints_per_10k_pax,0.1,,dgca_traffic_2024_04.pdf
+2024-04-01,Air India,Air India Group,complaints_per_10k_pax,0.9,,dgca_traffic_2024_04.pdf
+2024-04-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.4,,dgca_traffic_2024_04.pdf
+2024-04-01,Alliance Air,Alliance Air,complaints_per_10k_pax,7.6,,dgca_traffic_2024_04.pdf
+2024-04-01,Fly91,Fly91,complaints_per_10k_pax,0.0,,dgca_traffic_2024_04.pdf
+2024-04-01,Flybig,Flybig,complaints_per_10k_pax,26.7,,dgca_traffic_2024_04.pdf
+2024-04-01,IndiGo,IndiGo,complaints_per_10k_pax,0.1,,dgca_traffic_2024_04.pdf
+2024-04-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,279.0,,dgca_traffic_2024_04.pdf
+2024-04-01,SpiceJet,SpiceJet,complaints_per_10k_pax,4.7,,dgca_traffic_2024_04.pdf
+2024-04-01,Star Air,Star Air,complaints_per_10k_pax,3.4,,dgca_traffic_2024_04.pdf
+2024-04-01,Vistara,Air India Group,complaints_per_10k_pax,0.0,,dgca_traffic_2024_04.pdf
+2024-04-01,Zoom Air,Zoom Air,complaints_per_10k_pax,0.0,,dgca_traffic_2024_04.pdf
+2024-04-01,AIX Connect,Air India Group,otp_pct,79.5,4.0,dgca_traffic_2024_04.pdf
+2024-04-01,Air India,Air India Group,otp_pct,72.1,4.0,dgca_traffic_2024_04.pdf
+2024-04-01,Akasa Air,Akasa Air,otp_pct,89.2,4.0,dgca_traffic_2024_04.pdf
+2024-04-01,Alliance Air,Alliance Air,otp_pct,49.5,4.0,dgca_traffic_2024_04.pdf
+2024-04-01,IndiGo,IndiGo,otp_pct,76.1,4.0,dgca_traffic_2024_04.pdf
+2024-04-01,SpiceJet,SpiceJet,otp_pct,64.2,4.0,dgca_traffic_2024_04.pdf
+2024-04-01,Vistara,Air India Group,otp_pct,76.2,4.0,dgca_traffic_2024_04.pdf
+2024-05-01,AIX Connect,Air India Group,cancellation_rate_pct,0.94,,dgca_traffic_2024_05.pdf
+2024-05-01,Air India,Air India Group,cancellation_rate_pct,2.77,,dgca_traffic_2024_05.pdf
+2024-05-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.23,,dgca_traffic_2024_05.pdf
+2024-05-01,Alliance Air,Alliance Air,cancellation_rate_pct,3.98,,dgca_traffic_2024_05.pdf
+2024-05-01,Fly91,Fly91,cancellation_rate_pct,0.44,,dgca_traffic_2024_05.pdf
+2024-05-01,Flybig,Flybig,cancellation_rate_pct,30.61,,dgca_traffic_2024_05.pdf
+2024-05-01,IndiGo,IndiGo,cancellation_rate_pct,1.57,,dgca_traffic_2024_05.pdf
+2024-05-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,9.32,,dgca_traffic_2024_05.pdf
+2024-05-01,Industry,Industry,cancellation_rate_pct,1.7,,dgca_traffic_2024_05.pdf
+2024-05-01,SpiceJet,SpiceJet,cancellation_rate_pct,1.43,,dgca_traffic_2024_05.pdf
+2024-05-01,Star Air,Star Air,cancellation_rate_pct,0.63,,dgca_traffic_2024_05.pdf
+2024-05-01,Vistara,Air India Group,cancellation_rate_pct,0.2,,dgca_traffic_2024_05.pdf
+2024-05-01,Zoom Air,Zoom Air,cancellation_rate_pct,0.0,,dgca_traffic_2024_05.pdf
+2024-05-01,AIX Connect,Air India Group,complaints_per_10k_pax,0.1,,dgca_traffic_2024_05.pdf
+2024-05-01,Air India,Air India Group,complaints_per_10k_pax,1.0,,dgca_traffic_2024_05.pdf
+2024-05-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.4,,dgca_traffic_2024_05.pdf
+2024-05-01,Alliance Air,Alliance Air,complaints_per_10k_pax,5.1,,dgca_traffic_2024_05.pdf
+2024-05-01,Fly91,Fly91,complaints_per_10k_pax,0.0,,dgca_traffic_2024_05.pdf
+2024-05-01,Flybig,Flybig,complaints_per_10k_pax,18.7,,dgca_traffic_2024_05.pdf
+2024-05-01,IndiGo,IndiGo,complaints_per_10k_pax,0.1,,dgca_traffic_2024_05.pdf
+2024-05-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2024_05.pdf
+2024-05-01,SpiceJet,SpiceJet,complaints_per_10k_pax,5.2,,dgca_traffic_2024_05.pdf
+2024-05-01,Star Air,Star Air,complaints_per_10k_pax,1.6,,dgca_traffic_2024_05.pdf
+2024-05-01,Vistara,Air India Group,complaints_per_10k_pax,0.0,,dgca_traffic_2024_05.pdf
+2024-05-01,Zoom Air,Zoom Air,complaints_per_10k_pax,0.0,,dgca_traffic_2024_05.pdf
+2024-05-01,AIX Connect,Air India Group,otp_pct,74.9,4.0,dgca_traffic_2024_05.pdf
+2024-05-01,Air India,Air India Group,otp_pct,68.4,4.0,dgca_traffic_2024_05.pdf
+2024-05-01,Akasa Air,Akasa Air,otp_pct,85.9,4.0,dgca_traffic_2024_05.pdf
+2024-05-01,Alliance Air,Alliance Air,otp_pct,58.7,4.0,dgca_traffic_2024_05.pdf
+2024-05-01,IndiGo,IndiGo,otp_pct,72.8,4.0,dgca_traffic_2024_05.pdf
+2024-05-01,SpiceJet,SpiceJet,otp_pct,60.7,4.0,dgca_traffic_2024_05.pdf
+2024-05-01,Vistara,Air India Group,otp_pct,81.9,4.0,dgca_traffic_2024_05.pdf
+2024-06-01,AIX Connect,Air India Group,cancellation_rate_pct,0.2,,dgca_traffic_2024_06.pdf
+2024-06-01,Air India,Air India Group,cancellation_rate_pct,2.15,,dgca_traffic_2024_06.pdf
+2024-06-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.23,,dgca_traffic_2024_06.pdf
+2024-06-01,Alliance Air,Alliance Air,cancellation_rate_pct,4.36,,dgca_traffic_2024_06.pdf
+2024-06-01,Fly91,Fly91,cancellation_rate_pct,4.01,,dgca_traffic_2024_06.pdf
+2024-06-01,Flybig,Flybig,cancellation_rate_pct,22.78,,dgca_traffic_2024_06.pdf
+2024-06-01,IndiGo,IndiGo,cancellation_rate_pct,1.37,,dgca_traffic_2024_06.pdf
+2024-06-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,9.33,,dgca_traffic_2024_06.pdf
+2024-06-01,Industry,Industry,cancellation_rate_pct,1.47,,dgca_traffic_2024_06.pdf
+2024-06-01,SpiceJet,SpiceJet,cancellation_rate_pct,1.99,,dgca_traffic_2024_06.pdf
+2024-06-01,Star Air,Star Air,cancellation_rate_pct,0.45,,dgca_traffic_2024_06.pdf
+2024-06-01,Vistara,Air India Group,cancellation_rate_pct,0.02,,dgca_traffic_2024_06.pdf
+2024-06-01,AIX Connect,Air India Group,complaints_per_10k_pax,0.1,,dgca_traffic_2024_06.pdf
+2024-06-01,Air India,Air India Group,complaints_per_10k_pax,1.1,,dgca_traffic_2024_06.pdf
+2024-06-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.4,,dgca_traffic_2024_06.pdf
+2024-06-01,Alliance Air,Alliance Air,complaints_per_10k_pax,2.5,,dgca_traffic_2024_06.pdf
+2024-06-01,Fly91,Fly91,complaints_per_10k_pax,0.0,,dgca_traffic_2024_06.pdf
+2024-06-01,Flybig,Flybig,complaints_per_10k_pax,15.7,,dgca_traffic_2024_06.pdf
+2024-06-01,IndiGo,IndiGo,complaints_per_10k_pax,0.2,,dgca_traffic_2024_06.pdf
+2024-06-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2024_06.pdf
+2024-06-01,Industry,Industry,complaints_per_10k_pax,0.6,,dgca_traffic_2024_06.pdf
+2024-06-01,SpiceJet,SpiceJet,complaints_per_10k_pax,7.3,,dgca_traffic_2024_06.pdf
+2024-06-01,Star Air,Star Air,complaints_per_10k_pax,2.2,,dgca_traffic_2024_06.pdf
+2024-06-01,Vistara,Air India Group,complaints_per_10k_pax,0.0,,dgca_traffic_2024_06.pdf
+2024-06-01,AIX Connect,Air India Group,otp_pct,78.4,4.0,dgca_traffic_2024_06.pdf
+2024-06-01,Air India,Air India Group,otp_pct,60.6,4.0,dgca_traffic_2024_06.pdf
+2024-06-01,Akasa Air,Akasa Air,otp_pct,79.5,4.0,dgca_traffic_2024_06.pdf
+2024-06-01,Alliance Air,Alliance Air,otp_pct,58.6,4.0,dgca_traffic_2024_06.pdf
+2024-06-01,IndiGo,IndiGo,otp_pct,75.6,4.0,dgca_traffic_2024_06.pdf
+2024-06-01,SpiceJet,SpiceJet,otp_pct,46.1,4.0,dgca_traffic_2024_06.pdf
+2024-06-01,Vistara,Air India Group,otp_pct,79.0,4.0,dgca_traffic_2024_06.pdf
+2024-07-01,AIX Connect,Air India Group,cancellation_rate_pct,0.68,,dgca_traffic_2024_07.pdf
+2024-07-01,Air India,Air India Group,cancellation_rate_pct,0.47,,dgca_traffic_2024_07.pdf
+2024-07-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.93,,dgca_traffic_2024_07.pdf
+2024-07-01,Alliance Air,Alliance Air,cancellation_rate_pct,5.08,,dgca_traffic_2024_07.pdf
+2024-07-01,Fly91,Fly91,cancellation_rate_pct,4.5,,dgca_traffic_2024_07.pdf
+2024-07-01,Flybig,Flybig,cancellation_rate_pct,17.16,,dgca_traffic_2024_07.pdf
+2024-07-01,IndiGo,IndiGo,cancellation_rate_pct,2.25,,dgca_traffic_2024_07.pdf
+2024-07-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,18.01,,dgca_traffic_2024_07.pdf
+2024-07-01,Industry,Industry,cancellation_rate_pct,1.9,,dgca_traffic_2024_07.pdf
+2024-07-01,SpiceJet,SpiceJet,cancellation_rate_pct,3.11,,dgca_traffic_2024_07.pdf
+2024-07-01,Star Air,Star Air,cancellation_rate_pct,0.97,,dgca_traffic_2024_07.pdf
+2024-07-01,Vistara,Air India Group,cancellation_rate_pct,0.09,,dgca_traffic_2024_07.pdf
+2024-07-01,AIX Connect,Air India Group,complaints_per_10k_pax,0.2,,dgca_traffic_2024_07.pdf
+2024-07-01,Air India,Air India Group,complaints_per_10k_pax,1.9,,dgca_traffic_2024_07.pdf
+2024-07-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.5,,dgca_traffic_2024_07.pdf
+2024-07-01,Alliance Air,Alliance Air,complaints_per_10k_pax,5.3,,dgca_traffic_2024_07.pdf
+2024-07-01,Fly91,Fly91,complaints_per_10k_pax,1.0,,dgca_traffic_2024_07.pdf
+2024-07-01,Flybig,Flybig,complaints_per_10k_pax,29.7,,dgca_traffic_2024_07.pdf
+2024-07-01,IndiGo,IndiGo,complaints_per_10k_pax,0.2,,dgca_traffic_2024_07.pdf
+2024-07-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2024_07.pdf
+2024-07-01,SpiceJet,SpiceJet,complaints_per_10k_pax,12.3,,dgca_traffic_2024_07.pdf
+2024-07-01,Star Air,Star Air,complaints_per_10k_pax,1.3,,dgca_traffic_2024_07.pdf
+2024-07-01,Vistara,Air India Group,complaints_per_10k_pax,0.0,,dgca_traffic_2024_07.pdf
+2024-07-01,AIX Connect,Air India Group,otp_pct,70.3,4.0,dgca_traffic_2024_07.pdf
+2024-07-01,Air India,Air India Group,otp_pct,57.4,4.0,dgca_traffic_2024_07.pdf
+2024-07-01,Akasa Air,Akasa Air,otp_pct,64.2,4.0,dgca_traffic_2024_07.pdf
+2024-07-01,Alliance Air,Alliance Air,otp_pct,52.1,4.0,dgca_traffic_2024_07.pdf
+2024-07-01,IndiGo,IndiGo,otp_pct,62.0,4.0,dgca_traffic_2024_07.pdf
+2024-07-01,SpiceJet,SpiceJet,otp_pct,29.3,4.0,dgca_traffic_2024_07.pdf
+2024-07-01,Vistara,Air India Group,otp_pct,64.6,4.0,dgca_traffic_2024_07.pdf
+2024-08-01,AIX Connect,Air India Group,cancellation_rate_pct,1.38,,dgca_traffic_2024_08.pdf
+2024-08-01,Air India,Air India Group,cancellation_rate_pct,0.21,,dgca_traffic_2024_08.pdf
+2024-08-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.19,,dgca_traffic_2024_08.pdf
+2024-08-01,Alliance Air,Alliance Air,cancellation_rate_pct,4.92,,dgca_traffic_2024_08.pdf
+2024-08-01,Fly91,Fly91,cancellation_rate_pct,4.2,,dgca_traffic_2024_08.pdf
+2024-08-01,Flybig,Flybig,cancellation_rate_pct,20.21,,dgca_traffic_2024_08.pdf
+2024-08-01,IndiGo,IndiGo,cancellation_rate_pct,0.64,,dgca_traffic_2024_08.pdf
+2024-08-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,4.92,,dgca_traffic_2024_08.pdf
+2024-08-01,Industry,Industry,cancellation_rate_pct,0.83,,dgca_traffic_2024_08.pdf
+2024-08-01,SpiceJet,SpiceJet,cancellation_rate_pct,2.57,,dgca_traffic_2024_08.pdf
+2024-08-01,Star Air,Star Air,cancellation_rate_pct,0.71,,dgca_traffic_2024_08.pdf
+2024-08-01,Vistara,Air India Group,cancellation_rate_pct,0.17,,dgca_traffic_2024_08.pdf
+2024-08-01,AIX Connect,Air India Group,complaints_per_10k_pax,0.1,,dgca_traffic_2024_08.pdf
+2024-08-01,Air India,Air India Group,complaints_per_10k_pax,1.5,,dgca_traffic_2024_08.pdf
+2024-08-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.5,,dgca_traffic_2024_08.pdf
+2024-08-01,Alliance Air,Alliance Air,complaints_per_10k_pax,5.2,,dgca_traffic_2024_08.pdf
+2024-08-01,Fly91,Fly91,complaints_per_10k_pax,0.7,,dgca_traffic_2024_08.pdf
+2024-08-01,Flybig,Flybig,complaints_per_10k_pax,14.9,,dgca_traffic_2024_08.pdf
+2024-08-01,IndiGo,IndiGo,complaints_per_10k_pax,0.2,,dgca_traffic_2024_08.pdf
+2024-08-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2024_08.pdf
+2024-08-01,Industry,Industry,complaints_per_10k_pax,0.79,,dgca_traffic_2024_08.pdf
+2024-08-01,SpiceJet,SpiceJet,complaints_per_10k_pax,16.1,,dgca_traffic_2024_08.pdf
+2024-08-01,Star Air,Star Air,complaints_per_10k_pax,2.1,,dgca_traffic_2024_08.pdf
+2024-08-01,Vistara,Air India Group,complaints_per_10k_pax,0.0,,dgca_traffic_2024_08.pdf
+2024-08-01,AIX Connect,Air India Group,otp_pct,66.8,4.0,dgca_traffic_2024_08.pdf
+2024-08-01,Air India,Air India Group,otp_pct,66.0,4.0,dgca_traffic_2024_08.pdf
+2024-08-01,Akasa Air,Akasa Air,otp_pct,71.2,4.0,dgca_traffic_2024_08.pdf
+2024-08-01,Alliance Air,Alliance Air,otp_pct,55.3,4.0,dgca_traffic_2024_08.pdf
+2024-08-01,IndiGo,IndiGo,otp_pct,66.0,4.0,dgca_traffic_2024_08.pdf
+2024-08-01,SpiceJet,SpiceJet,otp_pct,31.0,4.0,dgca_traffic_2024_08.pdf
+2024-08-01,Vistara,Air India Group,otp_pct,68.6,4.0,dgca_traffic_2024_08.pdf
+2024-09-01,AIX Connect,Air India Group,cancellation_rate_pct,0.27,,dgca_traffic_2024_09.pdf
+2024-09-01,Air India,Air India Group,cancellation_rate_pct,0.13,,dgca_traffic_2024_09.pdf
+2024-09-01,Akasa Air,Akasa Air,cancellation_rate_pct,1.11,,dgca_traffic_2024_09.pdf
+2024-09-01,Alliance Air,Alliance Air,cancellation_rate_pct,4.74,,dgca_traffic_2024_09.pdf
+2024-09-01,Fly91,Fly91,cancellation_rate_pct,1.58,,dgca_traffic_2024_09.pdf
+2024-09-01,Flybig,Flybig,cancellation_rate_pct,17.97,,dgca_traffic_2024_09.pdf
+2024-09-01,IndiGo,IndiGo,cancellation_rate_pct,0.62,,dgca_traffic_2024_09.pdf
+2024-09-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,1.65,,dgca_traffic_2024_09.pdf
+2024-09-01,Industry,Industry,cancellation_rate_pct,0.85,,dgca_traffic_2024_09.pdf
+2024-09-01,SpiceJet,SpiceJet,cancellation_rate_pct,4.12,,dgca_traffic_2024_09.pdf
+2024-09-01,Star Air,Star Air,cancellation_rate_pct,1.07,,dgca_traffic_2024_09.pdf
+2024-09-01,Vistara,Air India Group,cancellation_rate_pct,0.88,,dgca_traffic_2024_09.pdf
+2024-09-01,AIX Connect,Air India Group,complaints_per_10k_pax,0.1,,dgca_traffic_2024_09.pdf
+2024-09-01,Air India,Air India Group,complaints_per_10k_pax,1.2,,dgca_traffic_2024_09.pdf
+2024-09-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.5,,dgca_traffic_2024_09.pdf
+2024-09-01,Alliance Air,Alliance Air,complaints_per_10k_pax,1.2,,dgca_traffic_2024_09.pdf
+2024-09-01,Fly91,Fly91,complaints_per_10k_pax,1.3,,dgca_traffic_2024_09.pdf
+2024-09-01,Flybig,Flybig,complaints_per_10k_pax,16.7,,dgca_traffic_2024_09.pdf
+2024-09-01,IndiGo,IndiGo,complaints_per_10k_pax,0.2,,dgca_traffic_2024_09.pdf
+2024-09-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2024_09.pdf
+2024-09-01,Industry,Industry,complaints_per_10k_pax,0.59,,dgca_traffic_2024_09.pdf
+2024-09-01,SpiceJet,SpiceJet,complaints_per_10k_pax,12.6,,dgca_traffic_2024_09.pdf
+2024-09-01,Star Air,Star Air,complaints_per_10k_pax,1.7,,dgca_traffic_2024_09.pdf
+2024-09-01,Vistara,Air India Group,complaints_per_10k_pax,0.0,,dgca_traffic_2024_09.pdf
+2024-09-01,AIX Connect,Air India Group,otp_pct,70.1,4.0,dgca_traffic_2024_09.pdf
+2024-09-01,Air India,Air India Group,otp_pct,68.1,4.0,dgca_traffic_2024_09.pdf
+2024-09-01,Akasa Air,Akasa Air,otp_pct,62.1,4.0,dgca_traffic_2024_09.pdf
+2024-09-01,Alliance Air,Alliance Air,otp_pct,53.8,4.0,dgca_traffic_2024_09.pdf
+2024-09-01,IndiGo,IndiGo,otp_pct,69.2,4.0,dgca_traffic_2024_09.pdf
+2024-09-01,SpiceJet,SpiceJet,otp_pct,30.4,4.0,dgca_traffic_2024_09.pdf
+2024-09-01,Vistara,Air India Group,otp_pct,69.1,4.0,dgca_traffic_2024_09.pdf
+2024-10-01,Air India,Air India Group,cancellation_rate_pct,0.62,,dgca_traffic_2024_10.pdf
+2024-10-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.31,,dgca_traffic_2024_10.pdf
+2024-10-01,Alliance Air,Alliance Air,cancellation_rate_pct,4.06,,dgca_traffic_2024_10.pdf
+2024-10-01,Fly91,Fly91,cancellation_rate_pct,2.56,,dgca_traffic_2024_10.pdf
+2024-10-01,Flybig,Flybig,cancellation_rate_pct,22.22,,dgca_traffic_2024_10.pdf
+2024-10-01,IndiGo,IndiGo,cancellation_rate_pct,0.78,,dgca_traffic_2024_10.pdf
+2024-10-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,14.66,,dgca_traffic_2024_10.pdf
+2024-10-01,Industry,Industry,cancellation_rate_pct,1.03,,dgca_traffic_2024_10.pdf
+2024-10-01,SpiceJet,SpiceJet,cancellation_rate_pct,1.91,,dgca_traffic_2024_10.pdf
+2024-10-01,Star Air,Star Air,cancellation_rate_pct,0.64,,dgca_traffic_2024_10.pdf
+2024-10-01,Vistara,Air India Group,cancellation_rate_pct,1.25,,dgca_traffic_2024_10.pdf
+2024-10-01,Air India,Air India Group,complaints_per_10k_pax,0.6,,dgca_traffic_2024_10.pdf
+2024-10-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.5,,dgca_traffic_2024_10.pdf
+2024-10-01,Alliance Air,Alliance Air,complaints_per_10k_pax,2.1,,dgca_traffic_2024_10.pdf
+2024-10-01,Fly91,Fly91,complaints_per_10k_pax,1.2,,dgca_traffic_2024_10.pdf
+2024-10-01,Flybig,Flybig,complaints_per_10k_pax,14.7,,dgca_traffic_2024_10.pdf
+2024-10-01,IndiGo,IndiGo,complaints_per_10k_pax,0.2,,dgca_traffic_2024_10.pdf
+2024-10-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2024_10.pdf
+2024-10-01,Industry,Industry,complaints_per_10k_pax,0.42,,dgca_traffic_2024_10.pdf
+2024-10-01,SpiceJet,SpiceJet,complaints_per_10k_pax,6.1,,dgca_traffic_2024_10.pdf
+2024-10-01,Star Air,Star Air,complaints_per_10k_pax,1.6,,dgca_traffic_2024_10.pdf
+2024-10-01,Vistara,Air India Group,complaints_per_10k_pax,0.0,,dgca_traffic_2024_10.pdf
+2024-10-01,Air India,Air India Group,otp_pct,66.3,4.0,dgca_traffic_2024_10.pdf
+2024-10-01,Akasa Air,Akasa Air,otp_pct,67.2,4.0,dgca_traffic_2024_10.pdf
+2024-10-01,Alliance Air,Alliance Air,otp_pct,54.4,4.0,dgca_traffic_2024_10.pdf
+2024-10-01,IndiGo,IndiGo,otp_pct,71.9,4.0,dgca_traffic_2024_10.pdf
+2024-10-01,SpiceJet,SpiceJet,otp_pct,63.8,4.0,dgca_traffic_2024_10.pdf
+2024-10-01,Vistara,Air India Group,otp_pct,71.4,4.0,dgca_traffic_2024_10.pdf
+2024-11-01,Air India,Air India Group,cancellation_rate_pct,1.37,,dgca_traffic_2024_11.pdf
+2024-11-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.51,,dgca_traffic_2024_11.pdf
+2024-11-01,Alliance Air,Alliance Air,cancellation_rate_pct,4.23,,dgca_traffic_2024_11.pdf
+2024-11-01,Fly91,Fly91,cancellation_rate_pct,0.77,,dgca_traffic_2024_11.pdf
+2024-11-01,Flybig,Flybig,cancellation_rate_pct,36.71,,dgca_traffic_2024_11.pdf
+2024-11-01,IndiGo,IndiGo,cancellation_rate_pct,0.95,,dgca_traffic_2024_11.pdf
+2024-11-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,0.27,,dgca_traffic_2024_11.pdf
+2024-11-01,Industry,Industry,cancellation_rate_pct,1.25,,dgca_traffic_2024_11.pdf
+2024-11-01,SpiceJet,SpiceJet,cancellation_rate_pct,1.32,,dgca_traffic_2024_11.pdf
+2024-11-01,Star Air,Star Air,cancellation_rate_pct,0.86,,dgca_traffic_2024_11.pdf
+2024-11-01,Vistara,Air India Group,cancellation_rate_pct,1.59,,dgca_traffic_2024_11.pdf
+2024-11-01,Air India,Air India Group,complaints_per_10k_pax,0.7,,dgca_traffic_2024_11.pdf
+2024-11-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.4,,dgca_traffic_2024_11.pdf
+2024-11-01,Alliance Air,Alliance Air,complaints_per_10k_pax,1.7,,dgca_traffic_2024_11.pdf
+2024-11-01,Fly91,Fly91,complaints_per_10k_pax,1.0,,dgca_traffic_2024_11.pdf
+2024-11-01,Flybig,Flybig,complaints_per_10k_pax,20.7,,dgca_traffic_2024_11.pdf
+2024-11-01,IndiGo,IndiGo,complaints_per_10k_pax,0.2,,dgca_traffic_2024_11.pdf
+2024-11-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2024_11.pdf
+2024-11-01,Industry,Industry,complaints_per_10k_pax,0.44,,dgca_traffic_2024_11.pdf
+2024-11-01,SpiceJet,SpiceJet,complaints_per_10k_pax,3.9,,dgca_traffic_2024_11.pdf
+2024-11-01,Star Air,Star Air,complaints_per_10k_pax,1.8,,dgca_traffic_2024_11.pdf
+2024-11-01,Vistara,Air India Group,complaints_per_10k_pax,0.1,,dgca_traffic_2024_11.pdf
+2024-11-01,Air India,Air India Group,otp_pct,58.8,4.0,dgca_traffic_2024_11.pdf
+2024-11-01,Akasa Air,Akasa Air,otp_pct,66.4,4.0,dgca_traffic_2024_11.pdf
+2024-11-01,Alliance Air,Alliance Air,otp_pct,58.9,4.0,dgca_traffic_2024_11.pdf
+2024-11-01,IndiGo,IndiGo,otp_pct,74.5,4.0,dgca_traffic_2024_11.pdf
+2024-11-01,SpiceJet,SpiceJet,otp_pct,62.5,4.0,dgca_traffic_2024_11.pdf
+2024-11-01,Vistara,Air India Group,otp_pct,79.3,4.0,dgca_traffic_2024_11.pdf
+2024-12-01,Air India,Air India Group,cancellation_rate_pct,0.31,,dgca_traffic_2024_12.pdf
+2024-12-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.66,,dgca_traffic_2024_12.pdf
+2024-12-01,Alliance Air,Alliance Air,cancellation_rate_pct,4.35,,dgca_traffic_2024_12.pdf
+2024-12-01,Fly91,Fly91,cancellation_rate_pct,0.46,,dgca_traffic_2024_12.pdf
+2024-12-01,Flybig,Flybig,cancellation_rate_pct,19.23,,dgca_traffic_2024_12.pdf
+2024-12-01,IndiGo,IndiGo,cancellation_rate_pct,1.17,,dgca_traffic_2024_12.pdf
+2024-12-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,2.83,,dgca_traffic_2024_12.pdf
+2024-12-01,Industry,Industry,cancellation_rate_pct,1.07,,dgca_traffic_2024_12.pdf
+2024-12-01,SpiceJet,SpiceJet,cancellation_rate_pct,1.81,,dgca_traffic_2024_12.pdf
+2024-12-01,Star Air,Star Air,cancellation_rate_pct,0.72,,dgca_traffic_2024_12.pdf
+2024-12-01,Air India,Air India Group,complaints_per_10k_pax,0.9,,dgca_traffic_2024_12.pdf
+2024-12-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.4,,dgca_traffic_2024_12.pdf
+2024-12-01,Alliance Air,Alliance Air,complaints_per_10k_pax,3.1,,dgca_traffic_2024_12.pdf
+2024-12-01,Fly91,Fly91,complaints_per_10k_pax,0.8,,dgca_traffic_2024_12.pdf
+2024-12-01,Flybig,Flybig,complaints_per_10k_pax,26.4,,dgca_traffic_2024_12.pdf
+2024-12-01,IndiGo,IndiGo,complaints_per_10k_pax,0.2,,dgca_traffic_2024_12.pdf
+2024-12-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2024_12.pdf
+2024-12-01,Industry,Industry,complaints_per_10k_pax,0.55,,dgca_traffic_2024_12.pdf
+2024-12-01,SpiceJet,SpiceJet,complaints_per_10k_pax,4.2,,dgca_traffic_2024_12.pdf
+2024-12-01,Star Air,Star Air,complaints_per_10k_pax,3.0,,dgca_traffic_2024_12.pdf
+2024-12-01,Air India,Air India Group,otp_pct,67.6,4.0,dgca_traffic_2024_12.pdf
+2024-12-01,Akasa Air,Akasa Air,otp_pct,62.7,4.0,dgca_traffic_2024_12.pdf
+2024-12-01,Alliance Air,Alliance Air,otp_pct,55.6,4.0,dgca_traffic_2024_12.pdf
+2024-12-01,IndiGo,IndiGo,otp_pct,73.4,4.0,dgca_traffic_2024_12.pdf
+2024-12-01,SpiceJet,SpiceJet,otp_pct,61.5,4.0,dgca_traffic_2024_12.pdf
+2025-01-01,Air India Group,Air India Group,cancellation_rate_pct,0.45,,dgca_traffic_2025_01.pdf
+2025-01-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.84,,dgca_traffic_2025_01.pdf
+2025-01-01,Alliance Air,Alliance Air,cancellation_rate_pct,4.35,,dgca_traffic_2025_01.pdf
+2025-01-01,Fly91,Fly91,cancellation_rate_pct,5.09,,dgca_traffic_2025_01.pdf
+2025-01-01,Flybig,Flybig,cancellation_rate_pct,17.74,,dgca_traffic_2025_01.pdf
+2025-01-01,IndiGo,IndiGo,cancellation_rate_pct,1.89,,dgca_traffic_2025_01.pdf
+2025-01-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,3.26,,dgca_traffic_2025_01.pdf
+2025-01-01,Industry,Industry,cancellation_rate_pct,1.62,,dgca_traffic_2025_01.pdf
+2025-01-01,SpiceJet,SpiceJet,cancellation_rate_pct,2.85,,dgca_traffic_2025_01.pdf
+2025-01-01,Star Air,Star Air,cancellation_rate_pct,1.35,,dgca_traffic_2025_01.pdf
+2025-01-01,Air India Group,Air India Group,complaints_per_10k_pax,0.9,,dgca_traffic_2025_01.pdf
+2025-01-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.5,,dgca_traffic_2025_01.pdf
+2025-01-01,Alliance Air,Alliance Air,complaints_per_10k_pax,22.4,,dgca_traffic_2025_01.pdf
+2025-01-01,Fly91,Fly91,complaints_per_10k_pax,1.9,,dgca_traffic_2025_01.pdf
+2025-01-01,Flybig,Flybig,complaints_per_10k_pax,28.6,,dgca_traffic_2025_01.pdf
+2025-01-01,IndiGo,IndiGo,complaints_per_10k_pax,0.2,,dgca_traffic_2025_01.pdf
+2025-01-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2025_01.pdf
+2025-01-01,Industry,Industry,complaints_per_10k_pax,0.67,,dgca_traffic_2025_01.pdf
+2025-01-01,SpiceJet,SpiceJet,complaints_per_10k_pax,4.4,,dgca_traffic_2025_01.pdf
+2025-01-01,Star Air,Star Air,complaints_per_10k_pax,1.7,,dgca_traffic_2025_01.pdf
+2025-01-01,Air India Group,Air India Group,otp_pct,69.8,6.0,dgca_traffic_2025_01.pdf
+2025-01-01,Akasa Air,Akasa Air,otp_pct,71.5,6.0,dgca_traffic_2025_01.pdf
+2025-01-01,Alliance Air,Alliance Air,otp_pct,57.6,6.0,dgca_traffic_2025_01.pdf
+2025-01-01,IndiGo,IndiGo,otp_pct,75.5,6.0,dgca_traffic_2025_01.pdf
+2025-01-01,SpiceJet,SpiceJet,otp_pct,54.8,6.0,dgca_traffic_2025_01.pdf
+2025-02-01,Air India Group,Air India Group,cancellation_rate_pct,0.14,,dgca_traffic_2025_02.pdf
+2025-02-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.32,,dgca_traffic_2025_02.pdf
+2025-02-01,Alliance Air,Alliance Air,cancellation_rate_pct,4.39,,dgca_traffic_2025_02.pdf
+2025-02-01,Fly91,Fly91,cancellation_rate_pct,0.94,,dgca_traffic_2025_02.pdf
+2025-02-01,Flybig,Flybig,cancellation_rate_pct,58.13,,dgca_traffic_2025_02.pdf
+2025-02-01,IndiGo,IndiGo,cancellation_rate_pct,0.31,,dgca_traffic_2025_02.pdf
+2025-02-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,2.55,,dgca_traffic_2025_02.pdf
+2025-02-01,Industry,Industry,cancellation_rate_pct,0.63,,dgca_traffic_2025_02.pdf
+2025-02-01,SpiceJet,SpiceJet,cancellation_rate_pct,1.42,,dgca_traffic_2025_02.pdf
+2025-02-01,Star Air,Star Air,cancellation_rate_pct,0.56,,dgca_traffic_2025_02.pdf
+2025-02-01,Air India Group,Air India Group,complaints_per_10k_pax,0.7,,dgca_traffic_2025_02.pdf
+2025-02-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.6,,dgca_traffic_2025_02.pdf
+2025-02-01,Alliance Air,Alliance Air,complaints_per_10k_pax,23.0,,dgca_traffic_2025_02.pdf
+2025-02-01,Fly91,Fly91,complaints_per_10k_pax,2.6,,dgca_traffic_2025_02.pdf
+2025-02-01,Flybig,Flybig,complaints_per_10k_pax,42.4,,dgca_traffic_2025_02.pdf
+2025-02-01,IndiGo,IndiGo,complaints_per_10k_pax,0.2,,dgca_traffic_2025_02.pdf
+2025-02-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2025_02.pdf
+2025-02-01,Industry,Industry,complaints_per_10k_pax,0.58,,dgca_traffic_2025_02.pdf
+2025-02-01,SpiceJet,SpiceJet,complaints_per_10k_pax,2.8,,dgca_traffic_2025_02.pdf
+2025-02-01,Star Air,Star Air,complaints_per_10k_pax,0.7,,dgca_traffic_2025_02.pdf
+2025-02-01,Air India Group,Air India Group,otp_pct,73.4,6.0,dgca_traffic_2025_02.pdf
+2025-02-01,Akasa Air,Akasa Air,otp_pct,78.6,6.0,dgca_traffic_2025_02.pdf
+2025-02-01,Alliance Air,Alliance Air,otp_pct,53.7,6.0,dgca_traffic_2025_02.pdf
+2025-02-01,IndiGo,IndiGo,otp_pct,80.2,6.0,dgca_traffic_2025_02.pdf
+2025-02-01,SpiceJet,SpiceJet,otp_pct,59.0,6.0,dgca_traffic_2025_02.pdf
+2025-03-01,Air India Group,Air India Group,cancellation_rate_pct,0.15,,dgca_traffic_2025_03.pdf
+2025-03-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.02,,dgca_traffic_2025_03.pdf
+2025-03-01,Alliance Air,Alliance Air,cancellation_rate_pct,5.07,,dgca_traffic_2025_03.pdf
+2025-03-01,Fly91,Fly91,cancellation_rate_pct,2.42,,dgca_traffic_2025_03.pdf
+2025-03-01,Flybig,Flybig,cancellation_rate_pct,44.01,,dgca_traffic_2025_03.pdf
+2025-03-01,IndiGo,IndiGo,cancellation_rate_pct,0.31,,dgca_traffic_2025_03.pdf
+2025-03-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,2.28,,dgca_traffic_2025_03.pdf
+2025-03-01,Industry,Industry,cancellation_rate_pct,0.56,,dgca_traffic_2025_03.pdf
+2025-03-01,SpiceJet,SpiceJet,cancellation_rate_pct,1.09,,dgca_traffic_2025_03.pdf
+2025-03-01,Star Air,Star Air,cancellation_rate_pct,0.67,,dgca_traffic_2025_03.pdf
+2025-03-01,Air India Group,Air India Group,complaints_per_10k_pax,0.6,,dgca_traffic_2025_03.pdf
+2025-03-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.5,,dgca_traffic_2025_03.pdf
+2025-03-01,Alliance Air,Alliance Air,complaints_per_10k_pax,20.0,,dgca_traffic_2025_03.pdf
+2025-03-01,Fly91,Fly91,complaints_per_10k_pax,2.4,,dgca_traffic_2025_03.pdf
+2025-03-01,Flybig,Flybig,complaints_per_10k_pax,25.8,,dgca_traffic_2025_03.pdf
+2025-03-01,IndiGo,IndiGo,complaints_per_10k_pax,0.2,,dgca_traffic_2025_03.pdf
+2025-03-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2025_03.pdf
+2025-03-01,SpiceJet,SpiceJet,complaints_per_10k_pax,2.8,,dgca_traffic_2025_03.pdf
+2025-03-01,Star Air,Star Air,complaints_per_10k_pax,0.3,,dgca_traffic_2025_03.pdf
+2025-03-01,Air India Group,Air India Group,otp_pct,82.0,6.0,dgca_traffic_2025_03.pdf
+2025-03-01,Akasa Air,Akasa Air,otp_pct,86.9,6.0,dgca_traffic_2025_03.pdf
+2025-03-01,Alliance Air,Alliance Air,otp_pct,64.9,6.0,dgca_traffic_2025_03.pdf
+2025-03-01,IndiGo,IndiGo,otp_pct,88.1,6.0,dgca_traffic_2025_03.pdf
+2025-03-01,SpiceJet,SpiceJet,otp_pct,72.1,6.0,dgca_traffic_2025_03.pdf
+2025-04-01,Air India Group,Air India Group,cancellation_rate_pct,0.27,,dgca_traffic_2025_04.pdf
+2025-04-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.02,,dgca_traffic_2025_04.pdf
+2025-04-01,Alliance Air,Alliance Air,cancellation_rate_pct,4.97,,dgca_traffic_2025_04.pdf
+2025-04-01,Fly91,Fly91,cancellation_rate_pct,1.01,,dgca_traffic_2025_04.pdf
+2025-04-01,Flybig,Flybig,cancellation_rate_pct,35.95,,dgca_traffic_2025_04.pdf
+2025-04-01,IndiGo,IndiGo,cancellation_rate_pct,0.46,,dgca_traffic_2025_04.pdf
+2025-04-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,0.48,,dgca_traffic_2025_04.pdf
+2025-04-01,Industry,Industry,cancellation_rate_pct,0.64,,dgca_traffic_2025_04.pdf
+2025-04-01,SpiceJet,SpiceJet,cancellation_rate_pct,1.53,,dgca_traffic_2025_04.pdf
+2025-04-01,Star Air,Star Air,cancellation_rate_pct,1.11,,dgca_traffic_2025_04.pdf
+2025-04-01,Air India Group,Air India Group,complaints_per_10k_pax,0.7,,dgca_traffic_2025_04.pdf
+2025-04-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.5,,dgca_traffic_2025_04.pdf
+2025-04-01,Alliance Air,Alliance Air,complaints_per_10k_pax,27.5,,dgca_traffic_2025_04.pdf
+2025-04-01,Fly91,Fly91,complaints_per_10k_pax,1.5,,dgca_traffic_2025_04.pdf
+2025-04-01,Flybig,Flybig,complaints_per_10k_pax,84.8,,dgca_traffic_2025_04.pdf
+2025-04-01,IndiGo,IndiGo,complaints_per_10k_pax,0.2,,dgca_traffic_2025_04.pdf
+2025-04-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2025_04.pdf
+2025-04-01,SpiceJet,SpiceJet,complaints_per_10k_pax,5.2,,dgca_traffic_2025_04.pdf
+2025-04-01,Star Air,Star Air,complaints_per_10k_pax,0.6,,dgca_traffic_2025_04.pdf
+2025-04-01,Air India Group,Air India Group,otp_pct,74.2,6.0,dgca_traffic_2025_04.pdf
+2025-04-01,Akasa Air,Akasa Air,otp_pct,77.5,6.0,dgca_traffic_2025_04.pdf
+2025-04-01,Alliance Air,Alliance Air,otp_pct,60.4,6.0,dgca_traffic_2025_04.pdf
+2025-04-01,IndiGo,IndiGo,otp_pct,80.0,6.0,dgca_traffic_2025_04.pdf
+2025-04-01,SpiceJet,SpiceJet,otp_pct,60.0,6.0,dgca_traffic_2025_04.pdf
+2025-05-01,Air India Group,Air India Group,cancellation_rate_pct,3.4,,dgca_traffic_2025_05.pdf
+2025-05-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.34,,dgca_traffic_2025_05.pdf
+2025-05-01,Alliance Air,Alliance Air,cancellation_rate_pct,4.72,,dgca_traffic_2025_05.pdf
+2025-05-01,Fly91,Fly91,cancellation_rate_pct,0.46,,dgca_traffic_2025_05.pdf
+2025-05-01,Flybig,Flybig,cancellation_rate_pct,22.14,,dgca_traffic_2025_05.pdf
+2025-05-01,IndiGo,IndiGo,cancellation_rate_pct,2.03,,dgca_traffic_2025_05.pdf
+2025-05-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,10.76,,dgca_traffic_2025_05.pdf
+2025-05-01,Industry,Industry,cancellation_rate_pct,2.51,,dgca_traffic_2025_05.pdf
+2025-05-01,SpiceJet,SpiceJet,cancellation_rate_pct,2.62,,dgca_traffic_2025_05.pdf
+2025-05-01,Star Air,Star Air,cancellation_rate_pct,1.5,,dgca_traffic_2025_05.pdf
+2025-05-01,Air India Group,Air India Group,complaints_per_10k_pax,0.8,,dgca_traffic_2025_05.pdf
+2025-05-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.4,,dgca_traffic_2025_05.pdf
+2025-05-01,Alliance Air,Alliance Air,complaints_per_10k_pax,34.3,,dgca_traffic_2025_05.pdf
+2025-05-01,Fly91,Fly91,complaints_per_10k_pax,0.8,,dgca_traffic_2025_05.pdf
+2025-05-01,Flybig,Flybig,complaints_per_10k_pax,32.2,,dgca_traffic_2025_05.pdf
+2025-05-01,IndiGo,IndiGo,complaints_per_10k_pax,0.2,,dgca_traffic_2025_05.pdf
+2025-05-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2025_05.pdf
+2025-05-01,SpiceJet,SpiceJet,complaints_per_10k_pax,5.8,,dgca_traffic_2025_05.pdf
+2025-05-01,Star Air,Star Air,complaints_per_10k_pax,2.0,,dgca_traffic_2025_05.pdf
+2025-05-01,Air India Group,Air India Group,otp_pct,79.7,6.0,dgca_traffic_2025_05.pdf
+2025-05-01,Akasa Air,Akasa Air,otp_pct,78.9,6.0,dgca_traffic_2025_05.pdf
+2025-05-01,Alliance Air,Alliance Air,otp_pct,53.5,6.0,dgca_traffic_2025_05.pdf
+2025-05-01,IndiGo,IndiGo,otp_pct,84.0,6.0,dgca_traffic_2025_05.pdf
+2025-05-01,SpiceJet,SpiceJet,otp_pct,50.1,6.0,dgca_traffic_2025_05.pdf
+2025-06-01,Air India Group,Air India Group,cancellation_rate_pct,0.91,,dgca_traffic_2025_06.pdf
+2025-06-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.05,,dgca_traffic_2025_06.pdf
+2025-06-01,Alliance Air,Alliance Air,cancellation_rate_pct,6.13,,dgca_traffic_2025_06.pdf
+2025-06-01,Fly91,Fly91,cancellation_rate_pct,2.22,,dgca_traffic_2025_06.pdf
+2025-06-01,Flybig,Flybig,cancellation_rate_pct,38.86,,dgca_traffic_2025_06.pdf
+2025-06-01,IndiGo,IndiGo,cancellation_rate_pct,0.43,,dgca_traffic_2025_06.pdf
+2025-06-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,4.29,,dgca_traffic_2025_06.pdf
+2025-06-01,Industry,Industry,cancellation_rate_pct,0.93,,dgca_traffic_2025_06.pdf
+2025-06-01,SpiceJet,SpiceJet,cancellation_rate_pct,3.27,,dgca_traffic_2025_06.pdf
+2025-06-01,Star Air,Star Air,cancellation_rate_pct,0.76,,dgca_traffic_2025_06.pdf
+2025-06-01,Air India Group,Air India Group,complaints_per_10k_pax,1.4,,dgca_traffic_2025_06.pdf
+2025-06-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.6,,dgca_traffic_2025_06.pdf
+2025-06-01,Alliance Air,Alliance Air,complaints_per_10k_pax,35.6,,dgca_traffic_2025_06.pdf
+2025-06-01,Fly91,Fly91,complaints_per_10k_pax,1.4,,dgca_traffic_2025_06.pdf
+2025-06-01,Flybig,Flybig,complaints_per_10k_pax,59.0,,dgca_traffic_2025_06.pdf
+2025-06-01,IndiGo,IndiGo,complaints_per_10k_pax,0.2,,dgca_traffic_2025_06.pdf
+2025-06-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2025_06.pdf
+2025-06-01,SpiceJet,SpiceJet,complaints_per_10k_pax,10.8,,dgca_traffic_2025_06.pdf
+2025-06-01,Star Air,Star Air,complaints_per_10k_pax,1.8,,dgca_traffic_2025_06.pdf
+2025-06-01,Air India Group,Air India Group,otp_pct,76.6,6.0,dgca_traffic_2025_06.pdf
+2025-06-01,Akasa Air,Akasa Air,otp_pct,82.9,6.0,dgca_traffic_2025_06.pdf
+2025-06-01,Alliance Air,Alliance Air,otp_pct,58.3,6.0,dgca_traffic_2025_06.pdf
+2025-06-01,IndiGo,IndiGo,otp_pct,86.3,6.0,dgca_traffic_2025_06.pdf
+2025-06-01,SpiceJet,SpiceJet,otp_pct,55.6,6.0,dgca_traffic_2025_06.pdf
+2025-07-01,Air India Group,Air India Group,cancellation_rate_pct,0.49,,dgca_traffic_2025_07.pdf
+2025-07-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.1,,dgca_traffic_2025_07.pdf
+2025-07-01,Alliance Air,Alliance Air,cancellation_rate_pct,5.82,,dgca_traffic_2025_07.pdf
+2025-07-01,Fly91,Fly91,cancellation_rate_pct,2.16,,dgca_traffic_2025_07.pdf
+2025-07-01,Flybig,Flybig,cancellation_rate_pct,47.34,,dgca_traffic_2025_07.pdf
+2025-07-01,IndiGo,IndiGo,cancellation_rate_pct,0.28,,dgca_traffic_2025_07.pdf
+2025-07-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,3.99,,dgca_traffic_2025_07.pdf
+2025-07-01,Industry,Industry,cancellation_rate_pct,0.81,,dgca_traffic_2025_07.pdf
+2025-07-01,SpiceJet,SpiceJet,cancellation_rate_pct,4.21,,dgca_traffic_2025_07.pdf
+2025-07-01,Star Air,Star Air,cancellation_rate_pct,0.46,,dgca_traffic_2025_07.pdf
+2025-07-01,Air India Group,Air India Group,complaints_per_10k_pax,1.7,,dgca_traffic_2025_07.pdf
+2025-07-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.6,,dgca_traffic_2025_07.pdf
+2025-07-01,Alliance Air,Alliance Air,complaints_per_10k_pax,51.1,,dgca_traffic_2025_07.pdf
+2025-07-01,Fly91,Fly91,complaints_per_10k_pax,1.6,,dgca_traffic_2025_07.pdf
+2025-07-01,Flybig,Flybig,complaints_per_10k_pax,64.7,,dgca_traffic_2025_07.pdf
+2025-07-01,IndiGo,IndiGo,complaints_per_10k_pax,0.2,,dgca_traffic_2025_07.pdf
+2025-07-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2025_07.pdf
+2025-07-01,SpiceJet,SpiceJet,complaints_per_10k_pax,7.8,,dgca_traffic_2025_07.pdf
+2025-07-01,Star Air,Star Air,complaints_per_10k_pax,1.1,,dgca_traffic_2025_07.pdf
+2025-07-01,Air India Group,Air India Group,otp_pct,82.6,6.0,dgca_traffic_2025_07.pdf
+2025-07-01,Akasa Air,Akasa Air,otp_pct,85.3,6.0,dgca_traffic_2025_07.pdf
+2025-07-01,Alliance Air,Alliance Air,otp_pct,54.8,6.0,dgca_traffic_2025_07.pdf
+2025-07-01,IndiGo,IndiGo,otp_pct,91.4,6.0,dgca_traffic_2025_07.pdf
+2025-07-01,SpiceJet,SpiceJet,otp_pct,62.7,6.0,dgca_traffic_2025_07.pdf
+2025-08-01,Air India Group,Air India Group,cancellation_rate_pct,0.69,,dgca_traffic_2025_08.pdf
+2025-08-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.0,,dgca_traffic_2025_08.pdf
+2025-08-01,Alliance Air,Alliance Air,cancellation_rate_pct,4.97,,dgca_traffic_2025_08.pdf
+2025-08-01,Fly91,Fly91,cancellation_rate_pct,0.18,,dgca_traffic_2025_08.pdf
+2025-08-01,Flybig,Flybig,cancellation_rate_pct,59.76,,dgca_traffic_2025_08.pdf
+2025-08-01,IndiGo,IndiGo,cancellation_rate_pct,0.51,,dgca_traffic_2025_08.pdf
+2025-08-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,10.88,,dgca_traffic_2025_08.pdf
+2025-08-01,Industry,Industry,cancellation_rate_pct,1.09,,dgca_traffic_2025_08.pdf
+2025-08-01,SpiceJet,SpiceJet,cancellation_rate_pct,4.31,,dgca_traffic_2025_08.pdf
+2025-08-01,Star Air,Star Air,cancellation_rate_pct,2.35,,dgca_traffic_2025_08.pdf
+2025-08-01,Air India Group,Air India Group,complaints_per_10k_pax,1.6,,dgca_traffic_2025_08.pdf
+2025-08-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.6,,dgca_traffic_2025_08.pdf
+2025-08-01,Alliance Air,Alliance Air,complaints_per_10k_pax,67.5,,dgca_traffic_2025_08.pdf
+2025-08-01,Fly91,Fly91,complaints_per_10k_pax,2.5,,dgca_traffic_2025_08.pdf
+2025-08-01,Flybig,Flybig,complaints_per_10k_pax,90.9,,dgca_traffic_2025_08.pdf
+2025-08-01,IndiGo,IndiGo,complaints_per_10k_pax,0.2,,dgca_traffic_2025_08.pdf
+2025-08-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2025_08.pdf
+2025-08-01,Industry,Industry,complaints_per_10k_pax,1.09,,dgca_traffic_2025_08.pdf
+2025-08-01,SpiceJet,SpiceJet,complaints_per_10k_pax,12.3,,dgca_traffic_2025_08.pdf
+2025-08-01,Star Air,Star Air,complaints_per_10k_pax,1.8,,dgca_traffic_2025_08.pdf
+2025-08-01,Air India Group,Air India Group,otp_pct,84.5,6.0,dgca_traffic_2025_08.pdf
+2025-08-01,Akasa Air,Akasa Air,otp_pct,87.0,6.0,dgca_traffic_2025_08.pdf
+2025-08-01,Alliance Air,Alliance Air,otp_pct,55.2,6.0,dgca_traffic_2025_08.pdf
+2025-08-01,IndiGo,IndiGo,otp_pct,90.6,6.0,dgca_traffic_2025_08.pdf
+2025-08-01,SpiceJet,SpiceJet,otp_pct,68.2,6.0,dgca_traffic_2025_08.pdf
+2025-09-01,Air India Group,Air India Group,cancellation_rate_pct,0.48,,dgca_traffic_2025_09.pdf
+2025-09-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.03,,dgca_traffic_2025_09.pdf
+2025-09-01,Alliance Air,Alliance Air,cancellation_rate_pct,6.03,,dgca_traffic_2025_09.pdf
+2025-09-01,Fly91,Fly91,cancellation_rate_pct,1.49,,dgca_traffic_2025_09.pdf
+2025-09-01,Flybig,Flybig,cancellation_rate_pct,65.97,,dgca_traffic_2025_09.pdf
+2025-09-01,IndiGo,IndiGo,cancellation_rate_pct,0.62,,dgca_traffic_2025_09.pdf
+2025-09-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,3.49,,dgca_traffic_2025_09.pdf
+2025-09-01,Industry,Industry,cancellation_rate_pct,1.04,,dgca_traffic_2025_09.pdf
+2025-09-01,SpiceJet,SpiceJet,cancellation_rate_pct,2.58,,dgca_traffic_2025_09.pdf
+2025-09-01,Star Air,Star Air,cancellation_rate_pct,1.23,,dgca_traffic_2025_09.pdf
+2025-09-01,Air India Group,Air India Group,complaints_per_10k_pax,1.4,,dgca_traffic_2025_09.pdf
+2025-09-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.7,,dgca_traffic_2025_09.pdf
+2025-09-01,Alliance Air,Alliance Air,complaints_per_10k_pax,49.6,,dgca_traffic_2025_09.pdf
+2025-09-01,Fly91,Fly91,complaints_per_10k_pax,2.2,,dgca_traffic_2025_09.pdf
+2025-09-01,Flybig,Flybig,complaints_per_10k_pax,49.2,,dgca_traffic_2025_09.pdf
+2025-09-01,IndiGo,IndiGo,complaints_per_10k_pax,0.2,,dgca_traffic_2025_09.pdf
+2025-09-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2025_09.pdf
+2025-09-01,Industry,Industry,complaints_per_10k_pax,0.97,,dgca_traffic_2025_09.pdf
+2025-09-01,SpiceJet,SpiceJet,complaints_per_10k_pax,10.4,,dgca_traffic_2025_09.pdf
+2025-09-01,Star Air,Star Air,complaints_per_10k_pax,1.8,,dgca_traffic_2025_09.pdf
+2025-09-01,Air India Group,Air India Group,otp_pct,79.6,6.0,dgca_traffic_2025_09.pdf
+2025-09-01,Akasa Air,Akasa Air,otp_pct,84.7,6.0,dgca_traffic_2025_09.pdf
+2025-09-01,Alliance Air,Alliance Air,otp_pct,60.2,6.0,dgca_traffic_2025_09.pdf
+2025-09-01,IndiGo,IndiGo,otp_pct,87.4,6.0,dgca_traffic_2025_09.pdf
+2025-09-01,SpiceJet,SpiceJet,otp_pct,65.1,6.0,dgca_traffic_2025_09.pdf
+2025-10-01,Air India Group,Air India Group,cancellation_rate_pct,0.71,,dgca_traffic_2025_10.pdf
+2025-10-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.19,,dgca_traffic_2025_10.pdf
+2025-10-01,Alliance Air,Alliance Air,cancellation_rate_pct,5.85,,dgca_traffic_2025_10.pdf
+2025-10-01,Fly91,Fly91,cancellation_rate_pct,1.03,,dgca_traffic_2025_10.pdf
+2025-10-01,IndiGo,IndiGo,cancellation_rate_pct,0.48,,dgca_traffic_2025_10.pdf
+2025-10-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,17.54,,dgca_traffic_2025_10.pdf
+2025-10-01,Industry,Industry,cancellation_rate_pct,0.71,,dgca_traffic_2025_10.pdf
+2025-10-01,SpiceJet,SpiceJet,cancellation_rate_pct,1.97,,dgca_traffic_2025_10.pdf
+2025-10-01,Star Air,Star Air,cancellation_rate_pct,1.27,,dgca_traffic_2025_10.pdf
+2025-10-01,Air India Group,Air India Group,complaints_per_10k_pax,1.4,,dgca_traffic_2025_10.pdf
+2025-10-01,Akasa Air,Akasa Air,complaints_per_10k_pax,0.8,,dgca_traffic_2025_10.pdf
+2025-10-01,Alliance Air,Alliance Air,complaints_per_10k_pax,74.6,,dgca_traffic_2025_10.pdf
+2025-10-01,Fly91,Fly91,complaints_per_10k_pax,2.7,,dgca_traffic_2025_10.pdf
+2025-10-01,IndiGo,IndiGo,complaints_per_10k_pax,0.2,,dgca_traffic_2025_10.pdf
+2025-10-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2025_10.pdf
+2025-10-01,Industry,Industry,complaints_per_10k_pax,1.1,,dgca_traffic_2025_10.pdf
+2025-10-01,SpiceJet,SpiceJet,complaints_per_10k_pax,13.8,,dgca_traffic_2025_10.pdf
+2025-10-01,Star Air,Star Air,complaints_per_10k_pax,3.0,,dgca_traffic_2025_10.pdf
+2025-10-01,Air India Group,Air India Group,otp_pct,79.3,6.0,dgca_traffic_2025_10.pdf
+2025-10-01,Akasa Air,Akasa Air,otp_pct,79.2,6.0,dgca_traffic_2025_10.pdf
+2025-10-01,Alliance Air,Alliance Air,otp_pct,60.0,6.0,dgca_traffic_2025_10.pdf
+2025-10-01,IndiGo,IndiGo,otp_pct,84.1,6.0,dgca_traffic_2025_10.pdf
+2025-10-01,SpiceJet,SpiceJet,otp_pct,54.4,6.0,dgca_traffic_2025_10.pdf
+2025-11-01,Air India Group,Air India Group,cancellation_rate_pct,0.71,,dgca_traffic_2025_11.pdf
+2025-11-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.46,,dgca_traffic_2025_11.pdf
+2025-11-01,Alliance Air,Alliance Air,cancellation_rate_pct,4.81,,dgca_traffic_2025_11.pdf
+2025-11-01,Fly91,Fly91,cancellation_rate_pct,1.19,,dgca_traffic_2025_11.pdf
+2025-11-01,IndiGo,IndiGo,cancellation_rate_pct,1.57,,dgca_traffic_2025_11.pdf
+2025-11-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,5.36,,dgca_traffic_2025_11.pdf
+2025-11-01,Industry,Industry,cancellation_rate_pct,1.33,,dgca_traffic_2025_11.pdf
+2025-11-01,SpiceJet,SpiceJet,cancellation_rate_pct,1.27,,dgca_traffic_2025_11.pdf
+2025-11-01,Star Air,Star Air,cancellation_rate_pct,0.96,,dgca_traffic_2025_11.pdf
+2025-11-01,Air India Group,Air India Group,complaints_per_10k_pax,0.7,,dgca_traffic_2025_11.pdf
+2025-11-01,Akasa Air,Akasa Air,complaints_per_10k_pax,1.0,,dgca_traffic_2025_11.pdf
+2025-11-01,Alliance Air,Alliance Air,complaints_per_10k_pax,39.1,,dgca_traffic_2025_11.pdf
+2025-11-01,Fly91,Fly91,complaints_per_10k_pax,4.2,,dgca_traffic_2025_11.pdf
+2025-11-01,IndiGo,IndiGo,complaints_per_10k_pax,0.2,,dgca_traffic_2025_11.pdf
+2025-11-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2025_11.pdf
+2025-11-01,Industry,Industry,complaints_per_10k_pax,0.78,,dgca_traffic_2025_11.pdf
+2025-11-01,SpiceJet,SpiceJet,complaints_per_10k_pax,6.0,,dgca_traffic_2025_11.pdf
+2025-11-01,Star Air,Star Air,complaints_per_10k_pax,2.0,,dgca_traffic_2025_11.pdf
+2025-11-01,Air India Group,Air India Group,otp_pct,69.1,6.0,dgca_traffic_2025_11.pdf
+2025-11-01,Akasa Air,Akasa Air,otp_pct,72.2,6.0,dgca_traffic_2025_11.pdf
+2025-11-01,Alliance Air,Alliance Air,otp_pct,59.0,6.0,dgca_traffic_2025_11.pdf
+2025-11-01,IndiGo,IndiGo,otp_pct,69.0,6.0,dgca_traffic_2025_11.pdf
+2025-11-01,SpiceJet,SpiceJet,otp_pct,48.4,6.0,dgca_traffic_2025_11.pdf
+2025-12-01,Air India Group,Air India Group,cancellation_rate_pct,3.28,,dgca_traffic_2025_12.pdf
+2025-12-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.93,,dgca_traffic_2025_12.pdf
+2025-12-01,Alliance Air,Alliance Air,cancellation_rate_pct,4.94,,dgca_traffic_2025_12.pdf
+2025-12-01,Fly91,Fly91,cancellation_rate_pct,1.25,,dgca_traffic_2025_12.pdf
+2025-12-01,IndiGo,IndiGo,cancellation_rate_pct,9.65,,dgca_traffic_2025_12.pdf
+2025-12-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,13.45,,dgca_traffic_2025_12.pdf
+2025-12-01,Industry,Industry,cancellation_rate_pct,6.92,,dgca_traffic_2025_12.pdf
+2025-12-01,SpiceJet,SpiceJet,cancellation_rate_pct,1.89,,dgca_traffic_2025_12.pdf
+2025-12-01,Star Air,Star Air,cancellation_rate_pct,1.0,,dgca_traffic_2025_12.pdf
+2025-12-01,Air India Group,Air India Group,complaints_per_10k_pax,2.7,,dgca_traffic_2025_12.pdf
+2025-12-01,Akasa Air,Akasa Air,complaints_per_10k_pax,2.3,,dgca_traffic_2025_12.pdf
+2025-12-01,Alliance Air,Alliance Air,complaints_per_10k_pax,54.7,,dgca_traffic_2025_12.pdf
+2025-12-01,Fly91,Fly91,complaints_per_10k_pax,3.8,,dgca_traffic_2025_12.pdf
+2025-12-01,IndiGo,IndiGo,complaints_per_10k_pax,31.7,,dgca_traffic_2025_12.pdf
+2025-12-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2025_12.pdf
+2025-12-01,Industry,Industry,complaints_per_10k_pax,20.41,,dgca_traffic_2025_12.pdf
+2025-12-01,SpiceJet,SpiceJet,complaints_per_10k_pax,8.9,,dgca_traffic_2025_12.pdf
+2025-12-01,Star Air,Star Air,complaints_per_10k_pax,1.8,,dgca_traffic_2025_12.pdf
+2025-12-01,Air India Group,Air India Group,otp_pct,66.3,6.0,dgca_traffic_2025_12.pdf
+2025-12-01,Akasa Air,Akasa Air,otp_pct,55.6,6.0,dgca_traffic_2025_12.pdf
+2025-12-01,Alliance Air,Alliance Air,otp_pct,62.1,6.0,dgca_traffic_2025_12.pdf
+2025-12-01,IndiGo,IndiGo,otp_pct,62.7,6.0,dgca_traffic_2025_12.pdf
+2025-12-01,SpiceJet,SpiceJet,otp_pct,46.9,6.0,dgca_traffic_2025_12.pdf
+2026-01-01,Air India Group,Air India Group,cancellation_rate_pct,0.77,,dgca_traffic_2026_01.pdf
+2026-01-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.41,,dgca_traffic_2026_01.pdf
+2026-01-01,Alliance Air,Alliance Air,cancellation_rate_pct,4.28,,dgca_traffic_2026_01.pdf
+2026-01-01,Fly91,Fly91,cancellation_rate_pct,1.51,,dgca_traffic_2026_01.pdf
+2026-01-01,IndiGo,IndiGo,cancellation_rate_pct,1.25,,dgca_traffic_2026_01.pdf
+2026-01-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,54.66,,dgca_traffic_2026_01.pdf
+2026-01-01,Industry,Industry,cancellation_rate_pct,1.44,,dgca_traffic_2026_01.pdf
+2026-01-01,SpiceJet,SpiceJet,cancellation_rate_pct,1.44,,dgca_traffic_2026_01.pdf
+2026-01-01,Star Air,Star Air,cancellation_rate_pct,0.74,,dgca_traffic_2026_01.pdf
+2026-01-01,Air India Group,Air India Group,complaints_per_10k_pax,3.1,,dgca_traffic_2026_01.pdf
+2026-01-01,Akasa Air,Akasa Air,complaints_per_10k_pax,3.0,,dgca_traffic_2026_01.pdf
+2026-01-01,Alliance Air,Alliance Air,complaints_per_10k_pax,43.3,,dgca_traffic_2026_01.pdf
+2026-01-01,Fly91,Fly91,complaints_per_10k_pax,6.0,,dgca_traffic_2026_01.pdf
+2026-01-01,IndiGo,IndiGo,complaints_per_10k_pax,7.1,,dgca_traffic_2026_01.pdf
+2026-01-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2026_01.pdf
+2026-01-01,Industry,Industry,complaints_per_10k_pax,6.01,,dgca_traffic_2026_01.pdf
+2026-01-01,SpiceJet,SpiceJet,complaints_per_10k_pax,8.1,,dgca_traffic_2026_01.pdf
+2026-01-01,Star Air,Star Air,complaints_per_10k_pax,2.0,,dgca_traffic_2026_01.pdf
+2026-01-01,Air India Group,Air India Group,delay_over_2h_pct,2.1,,dgca_traffic_2026_01.pdf
+2026-01-01,Akasa Air,Akasa Air,delay_over_2h_pct,6.3,,dgca_traffic_2026_01.pdf
+2026-01-01,Alliance Air,Alliance Air,delay_over_2h_pct,2.0,,dgca_traffic_2026_01.pdf
+2026-01-01,Fly91,Fly91,delay_over_2h_pct,4.6,,dgca_traffic_2026_01.pdf
+2026-01-01,IndiGo,IndiGo,delay_over_2h_pct,2.9,,dgca_traffic_2026_01.pdf
+2026-01-01,IndiaOne Air,IndiaOne Air,delay_over_2h_pct,3.0,,dgca_traffic_2026_01.pdf
+2026-01-01,Industry,Industry,delay_over_2h_pct,3.02,,dgca_traffic_2026_01.pdf
+2026-01-01,SpiceJet,SpiceJet,delay_over_2h_pct,7.2,,dgca_traffic_2026_01.pdf
+2026-01-01,Star Air,Star Air,delay_over_2h_pct,4.6,,dgca_traffic_2026_01.pdf
+2026-01-01,Air India Group,Air India Group,otp_pct,69.6,10.0,dgca_traffic_2026_01.pdf
+2026-01-01,Akasa Air,Akasa Air,otp_pct,59.8,10.0,dgca_traffic_2026_01.pdf
+2026-01-01,Alliance Air,Alliance Air,otp_pct,66.9,10.0,dgca_traffic_2026_01.pdf
+2026-01-01,IndiGo,IndiGo,otp_pct,70.9,10.0,dgca_traffic_2026_01.pdf
+2026-01-01,SpiceJet,SpiceJet,otp_pct,56.8,10.0,dgca_traffic_2026_01.pdf
+2026-02-01,Air India Group,Air India Group,cancellation_rate_pct,0.45,,dgca_traffic_2026_02.pdf
+2026-02-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.05,,dgca_traffic_2026_02.pdf
+2026-02-01,Alliance Air,Alliance Air,cancellation_rate_pct,4.13,,dgca_traffic_2026_02.pdf
+2026-02-01,Fly91,Fly91,cancellation_rate_pct,4.5,,dgca_traffic_2026_02.pdf
+2026-02-01,IndiGo,IndiGo,cancellation_rate_pct,0.13,,dgca_traffic_2026_02.pdf
+2026-02-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,7.81,,dgca_traffic_2026_02.pdf
+2026-02-01,Industry,Industry,cancellation_rate_pct,0.35,,dgca_traffic_2026_02.pdf
+2026-02-01,SpiceJet,SpiceJet,cancellation_rate_pct,0.43,,dgca_traffic_2026_02.pdf
+2026-02-01,Star Air,Star Air,cancellation_rate_pct,0.8,,dgca_traffic_2026_02.pdf
+2026-02-01,Air India Group,Air India Group,complaints_per_10k_pax,3.1,,dgca_traffic_2026_02.pdf
+2026-02-01,Akasa Air,Akasa Air,complaints_per_10k_pax,3.0,,dgca_traffic_2026_02.pdf
+2026-02-01,Alliance Air,Alliance Air,complaints_per_10k_pax,43.3,,dgca_traffic_2026_02.pdf
+2026-02-01,Fly91,Fly91,complaints_per_10k_pax,8.5,,dgca_traffic_2026_02.pdf
+2026-02-01,IndiGo,IndiGo,complaints_per_10k_pax,4.8,,dgca_traffic_2026_02.pdf
+2026-02-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2026_02.pdf
+2026-02-01,Industry,Industry,complaints_per_10k_pax,4.25,,dgca_traffic_2026_02.pdf
+2026-02-01,SpiceJet,SpiceJet,complaints_per_10k_pax,1.7,,dgca_traffic_2026_02.pdf
+2026-02-01,Star Air,Star Air,complaints_per_10k_pax,1.4,,dgca_traffic_2026_02.pdf
+2026-02-01,Air India Group,Air India Group,delay_over_2h_pct,1.29,,dgca_traffic_2026_02.pdf
+2026-02-01,Akasa Air,Akasa Air,delay_over_2h_pct,2.68,,dgca_traffic_2026_02.pdf
+2026-02-01,Alliance Air,Alliance Air,delay_over_2h_pct,1.83,,dgca_traffic_2026_02.pdf
+2026-02-01,Fly91,Fly91,delay_over_2h_pct,5.14,,dgca_traffic_2026_02.pdf
+2026-02-01,IndiGo,IndiGo,delay_over_2h_pct,0.62,,dgca_traffic_2026_02.pdf
+2026-02-01,IndiaOne Air,IndiaOne Air,delay_over_2h_pct,0.0,,dgca_traffic_2026_02.pdf
+2026-02-01,Industry,Industry,delay_over_2h_pct,1.2,,dgca_traffic_2026_02.pdf
+2026-02-01,SpiceJet,SpiceJet,delay_over_2h_pct,6.64,,dgca_traffic_2026_02.pdf
+2026-02-01,Star Air,Star Air,delay_over_2h_pct,1.77,,dgca_traffic_2026_02.pdf
+2026-02-01,Air India Group,Air India Group,otp_pct,71.0,10.0,dgca_traffic_2026_02.pdf
+2026-02-01,Akasa Air,Akasa Air,otp_pct,70.2,10.0,dgca_traffic_2026_02.pdf
+2026-02-01,Alliance Air,Alliance Air,otp_pct,68.3,10.0,dgca_traffic_2026_02.pdf
+2026-02-01,IndiGo,IndiGo,otp_pct,80.1,10.0,dgca_traffic_2026_02.pdf
+2026-02-01,SpiceJet,SpiceJet,otp_pct,50.9,10.0,dgca_traffic_2026_02.pdf
+2026-03-01,Air India Group,Air India Group,cancellation_rate_pct,0.41,,dgca_traffic_2026_03.pdf
+2026-03-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.07,,dgca_traffic_2026_03.pdf
+2026-03-01,Alliance Air,Alliance Air,cancellation_rate_pct,4.37,,dgca_traffic_2026_03.pdf
+2026-03-01,Fly91,Fly91,cancellation_rate_pct,0.88,,dgca_traffic_2026_03.pdf
+2026-03-01,IndiGo,IndiGo,cancellation_rate_pct,0.27,,dgca_traffic_2026_03.pdf
+2026-03-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,5.4,,dgca_traffic_2026_03.pdf
+2026-03-01,Industry,Industry,cancellation_rate_pct,0.5,,dgca_traffic_2026_03.pdf
+2026-03-01,SpiceJet,SpiceJet,cancellation_rate_pct,1.92,,dgca_traffic_2026_03.pdf
+2026-03-01,Star Air,Star Air,cancellation_rate_pct,0.81,,dgca_traffic_2026_03.pdf
+2026-03-01,Air India Group,Air India Group,complaints_per_10k_pax,3.9,,dgca_traffic_2026_03.pdf
+2026-03-01,Akasa Air,Akasa Air,complaints_per_10k_pax,2.4,,dgca_traffic_2026_03.pdf
+2026-03-01,Alliance Air,Alliance Air,complaints_per_10k_pax,63.7,,dgca_traffic_2026_03.pdf
+2026-03-01,Fly91,Fly91,complaints_per_10k_pax,3.9,,dgca_traffic_2026_03.pdf
+2026-03-01,IndiGo,IndiGo,complaints_per_10k_pax,5.5,,dgca_traffic_2026_03.pdf
+2026-03-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2026_03.pdf
+2026-03-01,Industry,Industry,complaints_per_10k_pax,5.13,,dgca_traffic_2026_03.pdf
+2026-03-01,SpiceJet,SpiceJet,complaints_per_10k_pax,2.5,,dgca_traffic_2026_03.pdf
+2026-03-01,Star Air,Star Air,complaints_per_10k_pax,3.1,,dgca_traffic_2026_03.pdf
+2026-03-01,Air India Group,Air India Group,delay_over_2h_pct,1.06,,dgca_traffic_2026_03.pdf
+2026-03-01,Akasa Air,Akasa Air,delay_over_2h_pct,0.35,,dgca_traffic_2026_03.pdf
+2026-03-01,Alliance Air,Alliance Air,delay_over_2h_pct,0.78,,dgca_traffic_2026_03.pdf
+2026-03-01,Fly91,Fly91,delay_over_2h_pct,6.53,,dgca_traffic_2026_03.pdf
+2026-03-01,IndiGo,IndiGo,delay_over_2h_pct,0.36,,dgca_traffic_2026_03.pdf
+2026-03-01,IndiaOne Air,IndiaOne Air,delay_over_2h_pct,0.0,,dgca_traffic_2026_03.pdf
+2026-03-01,Industry,Industry,delay_over_2h_pct,0.92,,dgca_traffic_2026_03.pdf
+2026-03-01,SpiceJet,SpiceJet,delay_over_2h_pct,8.67,,dgca_traffic_2026_03.pdf
+2026-03-01,Star Air,Star Air,delay_over_2h_pct,0.68,,dgca_traffic_2026_03.pdf
+2026-03-01,Air India Group,Air India Group,otp_pct,78.0,10.0,dgca_traffic_2026_03.pdf
+2026-03-01,Akasa Air,Akasa Air,otp_pct,82.6,10.0,dgca_traffic_2026_03.pdf
+2026-03-01,Alliance Air,Alliance Air,otp_pct,62.9,10.0,dgca_traffic_2026_03.pdf
+2026-03-01,IndiGo,IndiGo,otp_pct,88.7,10.0,dgca_traffic_2026_03.pdf
+2026-03-01,SpiceJet,SpiceJet,otp_pct,43.0,10.0,dgca_traffic_2026_03.pdf
+2026-04-01,Air India Group,Air India Group,cancellation_rate_pct,0.82,,dgca_traffic_2026_04.pdf
+2026-04-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.17,,dgca_traffic_2026_04.pdf
+2026-04-01,Fly91,Fly91,cancellation_rate_pct,1.17,,dgca_traffic_2026_04.pdf
+2026-04-01,IndiGo,IndiGo,cancellation_rate_pct,0.39,,dgca_traffic_2026_04.pdf
+2026-04-01,Industry,Industry,cancellation_rate_pct,0.66,,dgca_traffic_2026_04.pdf
+2026-04-01,SpiceJet,SpiceJet,cancellation_rate_pct,2.67,,dgca_traffic_2026_04.pdf
+2026-04-01,Star Air,Star Air,cancellation_rate_pct,0.69,,dgca_traffic_2026_04.pdf
+2026-04-01,Air India Group,Air India Group,complaints_per_10k_pax,3.9,,dgca_traffic_2026_04.pdf
+2026-04-01,Akasa Air,Akasa Air,complaints_per_10k_pax,2.4,,dgca_traffic_2026_04.pdf
+2026-04-01,Alliance Air,Alliance Air,complaints_per_10k_pax,87.2,,dgca_traffic_2026_04.pdf
+2026-04-01,Fly91,Fly91,complaints_per_10k_pax,2.8,,dgca_traffic_2026_04.pdf
+2026-04-01,IndiGo,IndiGo,complaints_per_10k_pax,1.4,,dgca_traffic_2026_04.pdf
+2026-04-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2026_04.pdf
+2026-04-01,SpiceJet,SpiceJet,complaints_per_10k_pax,2.0,,dgca_traffic_2026_04.pdf
+2026-04-01,Star Air,Star Air,complaints_per_10k_pax,1.9,,dgca_traffic_2026_04.pdf
+2026-04-01,Air India Group,Air India Group,delay_over_2h_pct,1.15,,dgca_traffic_2026_04.pdf
+2026-04-01,Akasa Air,Akasa Air,delay_over_2h_pct,0.56,,dgca_traffic_2026_04.pdf
+2026-04-01,Alliance Air,Alliance Air,delay_over_2h_pct,2.17,,dgca_traffic_2026_04.pdf
+2026-04-01,Fly91,Fly91,delay_over_2h_pct,1.54,,dgca_traffic_2026_04.pdf
+2026-04-01,IndiGo,IndiGo,delay_over_2h_pct,0.45,,dgca_traffic_2026_04.pdf
+2026-04-01,IndiaOne Air,IndiaOne Air,delay_over_2h_pct,0.0,,dgca_traffic_2026_04.pdf
+2026-04-01,Industry,Industry,delay_over_2h_pct,1.12,,dgca_traffic_2026_04.pdf
+2026-04-01,SpiceJet,SpiceJet,delay_over_2h_pct,12.83,,dgca_traffic_2026_04.pdf
+2026-04-01,Star Air,Star Air,delay_over_2h_pct,1.46,,dgca_traffic_2026_04.pdf
+2026-04-01,Air India Group,Air India Group,otp_pct,82.4,10.0,dgca_traffic_2026_04.pdf
+2026-04-01,Akasa Air,Akasa Air,otp_pct,81.4,10.0,dgca_traffic_2026_04.pdf
+2026-04-01,Alliance Air,Alliance Air,otp_pct,71.2,10.0,dgca_traffic_2026_04.pdf
+2026-04-01,IndiGo,IndiGo,otp_pct,88.5,10.0,dgca_traffic_2026_04.pdf
+2026-04-01,SpiceJet,SpiceJet,otp_pct,31.2,10.0,dgca_traffic_2026_04.pdf
+2026-05-01,Air India Group,Air India Group,cancellation_rate_pct,0.39,,dgca_traffic_2026_05.pdf
+2026-05-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.14,,dgca_traffic_2026_05.pdf
+2026-05-01,Alliance Air,Alliance Air,cancellation_rate_pct,4.29,,dgca_traffic_2026_05.pdf
+2026-05-01,Fly91,Fly91,cancellation_rate_pct,1.74,,dgca_traffic_2026_05.pdf
+2026-05-01,IndiGo,IndiGo,cancellation_rate_pct,0.36,,dgca_traffic_2026_05.pdf
+2026-05-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,5.58,,dgca_traffic_2026_05.pdf
+2026-05-01,Industry,Industry,cancellation_rate_pct,0.55,,dgca_traffic_2026_05.pdf
+2026-05-01,SpiceJet,SpiceJet,cancellation_rate_pct,4.04,,dgca_traffic_2026_05.pdf
+2026-05-01,Star Air,Star Air,cancellation_rate_pct,0.83,,dgca_traffic_2026_05.pdf
+2026-05-01,Air India Group,Air India Group,complaints_per_10k_pax,3.4,,dgca_traffic_2026_05.pdf
+2026-05-01,Akasa Air,Akasa Air,complaints_per_10k_pax,2.1,,dgca_traffic_2026_05.pdf
+2026-05-01,Alliance Air,Alliance Air,complaints_per_10k_pax,74.9,,dgca_traffic_2026_05.pdf
+2026-05-01,Fly91,Fly91,complaints_per_10k_pax,2.8,,dgca_traffic_2026_05.pdf
+2026-05-01,IndiGo,IndiGo,complaints_per_10k_pax,1.0,,dgca_traffic_2026_05.pdf
+2026-05-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2026_05.pdf
+2026-05-01,SpiceJet,SpiceJet,complaints_per_10k_pax,2.5,,dgca_traffic_2026_05.pdf
+2026-05-01,Star Air,Star Air,complaints_per_10k_pax,2.8,,dgca_traffic_2026_05.pdf
+2026-05-01,Air India Group,Air India Group,delay_over_2h_pct,1.85,,dgca_traffic_2026_05.pdf
+2026-05-01,Akasa Air,Akasa Air,delay_over_2h_pct,1.49,,dgca_traffic_2026_05.pdf
+2026-05-01,Alliance Air,Alliance Air,delay_over_2h_pct,2.09,,dgca_traffic_2026_05.pdf
+2026-05-01,Fly91,Fly91,delay_over_2h_pct,5.85,,dgca_traffic_2026_05.pdf
+2026-05-01,IndiGo,IndiGo,delay_over_2h_pct,0.78,,dgca_traffic_2026_05.pdf
+2026-05-01,IndiaOne Air,IndiaOne Air,delay_over_2h_pct,0.0,,dgca_traffic_2026_05.pdf
+2026-05-01,Industry,Industry,delay_over_2h_pct,1.56,,dgca_traffic_2026_05.pdf
+2026-05-01,SpiceJet,SpiceJet,delay_over_2h_pct,15.75,,dgca_traffic_2026_05.pdf
+2026-05-01,Star Air,Star Air,delay_over_2h_pct,0.7,,dgca_traffic_2026_05.pdf
+2026-05-01,Air India Group,Air India Group,otp_pct,74.5,10.0,dgca_traffic_2026_05.pdf
+2026-05-01,Akasa Air,Akasa Air,otp_pct,78.3,10.0,dgca_traffic_2026_05.pdf
+2026-05-01,Alliance Air,Alliance Air,otp_pct,70.5,10.0,dgca_traffic_2026_05.pdf
+2026-05-01,IndiGo,IndiGo,otp_pct,82.8,10.0,dgca_traffic_2026_05.pdf
+2026-05-01,SpiceJet,SpiceJet,otp_pct,26.5,10.0,dgca_traffic_2026_05.pdf
+2026-06-01,Air India Group,Air India Group,cancellation_rate_pct,0.49,,dgca_traffic_2026_06.pdf
+2026-06-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.2,,dgca_traffic_2026_06.pdf
+2026-06-01,Alliance Air,Alliance Air,cancellation_rate_pct,6.0,,dgca_traffic_2026_06.pdf
+2026-06-01,Fly91,Fly91,cancellation_rate_pct,4.15,,dgca_traffic_2026_06.pdf
+2026-06-01,IndiGo,IndiGo,cancellation_rate_pct,0.2,,dgca_traffic_2026_06.pdf
+2026-06-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,16.43,,dgca_traffic_2026_06.pdf
+2026-06-01,Industry,Industry,cancellation_rate_pct,0.63,,dgca_traffic_2026_06.pdf
+2026-06-01,SpiceJet,SpiceJet,cancellation_rate_pct,6.23,,dgca_traffic_2026_06.pdf
+2026-06-01,Star Air,Star Air,cancellation_rate_pct,1.02,,dgca_traffic_2026_06.pdf
+2026-06-01,Air India Group,Air India Group,complaints_per_10k_pax,3.2,,dgca_traffic_2026_06.pdf
+2026-06-01,Akasa Air,Akasa Air,complaints_per_10k_pax,2.0,,dgca_traffic_2026_06.pdf
+2026-06-01,Alliance Air,Alliance Air,complaints_per_10k_pax,68.6,,dgca_traffic_2026_06.pdf
+2026-06-01,Fly91,Fly91,complaints_per_10k_pax,3.2,,dgca_traffic_2026_06.pdf
+2026-06-01,IndiGo,IndiGo,complaints_per_10k_pax,1.0,,dgca_traffic_2026_06.pdf
+2026-06-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2026_06.pdf
+2026-06-01,SpiceJet,SpiceJet,complaints_per_10k_pax,3.4,,dgca_traffic_2026_06.pdf
+2026-06-01,Star Air,Star Air,complaints_per_10k_pax,1.1,,dgca_traffic_2026_06.pdf
+2026-06-01,Air India Group,Air India Group,delay_over_2h_pct,1.25,,dgca_traffic_2026_06.pdf
+2026-06-01,Akasa Air,Akasa Air,delay_over_2h_pct,0.87,,dgca_traffic_2026_06.pdf
+2026-06-01,Alliance Air,Alliance Air,delay_over_2h_pct,2.78,,dgca_traffic_2026_06.pdf
+2026-06-01,Fly91,Fly91,delay_over_2h_pct,5.59,,dgca_traffic_2026_06.pdf
+2026-06-01,IndiGo,IndiGo,delay_over_2h_pct,0.55,,dgca_traffic_2026_06.pdf
+2026-06-01,IndiaOne Air,IndiaOne Air,delay_over_2h_pct,0.0,,dgca_traffic_2026_06.pdf
+2026-06-01,Industry,Industry,delay_over_2h_pct,1.18,,dgca_traffic_2026_06.pdf
+2026-06-01,SpiceJet,SpiceJet,delay_over_2h_pct,17.31,,dgca_traffic_2026_06.pdf
+2026-06-01,Star Air,Star Air,delay_over_2h_pct,0.83,,dgca_traffic_2026_06.pdf
+2026-06-01,Air India Group,Air India Group,otp_pct,85.9,10.0,dgca_traffic_2026_06.pdf
+2026-06-01,Akasa Air,Akasa Air,otp_pct,82.7,10.0,dgca_traffic_2026_06.pdf
+2026-06-01,Alliance Air,Alliance Air,otp_pct,74.7,10.0,dgca_traffic_2026_06.pdf
+2026-06-01,IndiGo,IndiGo,otp_pct,89.4,10.0,dgca_traffic_2026_06.pdf
+2026-06-01,SpiceJet,SpiceJet,otp_pct,33.5,10.0,dgca_traffic_2026_06.pdf
+2026-07-01,Air India Group,Air India Group,cancellation_rate_pct,0.41,,dgca_traffic_2026_07.pdf
+2026-07-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.0,,dgca_traffic_2026_07.pdf
+2026-07-01,Alliance Air,Alliance Air,cancellation_rate_pct,3.76,,dgca_traffic_2026_07.pdf
+2026-07-01,Fly91,Fly91,cancellation_rate_pct,0.0,,dgca_traffic_2026_07.pdf
+2026-07-01,IndiGo,IndiGo,cancellation_rate_pct,0.31,,dgca_traffic_2026_07.pdf
+2026-07-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,15.44,,dgca_traffic_2026_07.pdf
+2026-07-01,Industry,Industry,cancellation_rate_pct,0.62,,dgca_traffic_2026_07.pdf
+2026-07-01,SpiceJet,SpiceJet,cancellation_rate_pct,8.58,,dgca_traffic_2026_07.pdf
+2026-07-01,Star Air,Star Air,cancellation_rate_pct,0.95,,dgca_traffic_2026_07.pdf
+2026-07-01,Air India Group,Air India Group,complaints_per_10k_pax,3.0,,dgca_traffic_2026_07.pdf
+2026-07-01,Akasa Air,Akasa Air,complaints_per_10k_pax,2.6,,dgca_traffic_2026_07.pdf
+2026-07-01,Alliance Air,Alliance Air,complaints_per_10k_pax,65.5,,dgca_traffic_2026_07.pdf
+2026-07-01,Fly91,Fly91,complaints_per_10k_pax,2.3,,dgca_traffic_2026_07.pdf
+2026-07-01,IndiGo,IndiGo,complaints_per_10k_pax,0.9,,dgca_traffic_2026_07.pdf
+2026-07-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2026_07.pdf
+2026-07-01,SpiceJet,SpiceJet,complaints_per_10k_pax,3.7,,dgca_traffic_2026_07.pdf
+2026-07-01,Star Air,Star Air,complaints_per_10k_pax,1.9,,dgca_traffic_2026_07.pdf
+2026-07-01,Air India Group,Air India Group,delay_over_2h_pct,0.94,,dgca_traffic_2026_07.pdf
+2026-07-01,Akasa Air,Akasa Air,delay_over_2h_pct,0.29,,dgca_traffic_2026_07.pdf
+2026-07-01,Alliance Air,Alliance Air,delay_over_2h_pct,1.47,,dgca_traffic_2026_07.pdf
+2026-07-01,Fly91,Fly91,delay_over_2h_pct,2.55,,dgca_traffic_2026_07.pdf
+2026-07-01,IndiGo,IndiGo,delay_over_2h_pct,0.71,,dgca_traffic_2026_07.pdf
+2026-07-01,IndiaOne Air,IndiaOne Air,delay_over_2h_pct,0.0,,dgca_traffic_2026_07.pdf
+2026-07-01,Industry,Industry,delay_over_2h_pct,1.26,,dgca_traffic_2026_07.pdf
+2026-07-01,SpiceJet,SpiceJet,delay_over_2h_pct,28.37,,dgca_traffic_2026_07.pdf
+2026-07-01,Star Air,Star Air,delay_over_2h_pct,1.1,,dgca_traffic_2026_07.pdf
+2026-07-01,Air India Group,Air India Group,otp_pct,88.5,10.0,dgca_traffic_2026_07.pdf
+2026-07-01,Akasa Air,Akasa Air,otp_pct,90.8,10.0,dgca_traffic_2026_07.pdf
+2026-07-01,Alliance Air,Alliance Air,otp_pct,76.0,10.0,dgca_traffic_2026_07.pdf
+2026-07-01,IndiGo,IndiGo,otp_pct,91.2,10.0,dgca_traffic_2026_07.pdf
+2026-07-01,SpiceJet,SpiceJet,otp_pct,34.6,10.0,dgca_traffic_2026_07.pdf
+2026-08-01,Air India Group,Air India Group,cancellation_rate_pct,1.14,,dgca_traffic_2026_08.pdf
+2026-08-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.07,,dgca_traffic_2026_08.pdf
+2026-08-01,Alliance Air,Alliance Air,cancellation_rate_pct,4.58,,dgca_traffic_2026_08.pdf
+2026-08-01,Fly91,Fly91,cancellation_rate_pct,1.35,,dgca_traffic_2026_08.pdf
+2026-08-01,IndiGo,IndiGo,cancellation_rate_pct,0.33,,dgca_traffic_2026_08.pdf
+2026-08-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,10.6,,dgca_traffic_2026_08.pdf
+2026-08-01,Industry,Industry,cancellation_rate_pct,1.04,,dgca_traffic_2026_08.pdf
+2026-08-01,SpiceJet,SpiceJet,cancellation_rate_pct,20.92,,dgca_traffic_2026_08.pdf
+2026-08-01,Star Air,Star Air,cancellation_rate_pct,0.9,,dgca_traffic_2026_08.pdf
+2026-08-01,Air India Group,Air India Group,complaints_per_10k_pax,2.4,,dgca_traffic_2026_08.pdf
+2026-08-01,Akasa Air,Akasa Air,complaints_per_10k_pax,2.6,,dgca_traffic_2026_08.pdf
+2026-08-01,Alliance Air,Alliance Air,complaints_per_10k_pax,50.5,,dgca_traffic_2026_08.pdf
+2026-08-01,Fly91,Fly91,complaints_per_10k_pax,2.9,,dgca_traffic_2026_08.pdf
+2026-08-01,IndiGo,IndiGo,complaints_per_10k_pax,1.0,,dgca_traffic_2026_08.pdf
+2026-08-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2026_08.pdf
+2026-08-01,Industry,Industry,complaints_per_10k_pax,1.76,,dgca_traffic_2026_08.pdf
+2026-08-01,SpiceJet,SpiceJet,complaints_per_10k_pax,5.2,,dgca_traffic_2026_08.pdf
+2026-08-01,Star Air,Star Air,complaints_per_10k_pax,1.7,,dgca_traffic_2026_08.pdf
+2026-08-01,Air India Group,Air India Group,delay_over_2h_pct,1.29,,dgca_traffic_2026_08.pdf
+2026-08-01,Akasa Air,Akasa Air,delay_over_2h_pct,0.45,,dgca_traffic_2026_08.pdf
+2026-08-01,Alliance Air,Alliance Air,delay_over_2h_pct,2.47,,dgca_traffic_2026_08.pdf
+2026-08-01,Fly91,Fly91,delay_over_2h_pct,3.46,,dgca_traffic_2026_08.pdf
+2026-08-01,IndiGo,IndiGo,delay_over_2h_pct,0.44,,dgca_traffic_2026_08.pdf
+2026-08-01,IndiaOne Air,IndiaOne Air,delay_over_2h_pct,0.0,,dgca_traffic_2026_08.pdf
+2026-08-01,Industry,Industry,delay_over_2h_pct,1.39,,dgca_traffic_2026_08.pdf
+2026-08-01,SpiceJet,SpiceJet,delay_over_2h_pct,48.05,,dgca_traffic_2026_08.pdf
+2026-08-01,Star Air,Star Air,delay_over_2h_pct,0.7,,dgca_traffic_2026_08.pdf
+2026-08-01,Air India Group,Air India Group,otp_pct,83.9,10.0,dgca_traffic_2026_08.pdf
+2026-08-01,Akasa Air,Akasa Air,otp_pct,90.5,10.0,dgca_traffic_2026_08.pdf
+2026-08-01,Alliance Air,Alliance Air,otp_pct,71.8,10.0,dgca_traffic_2026_08.pdf
+2026-08-01,IndiGo,IndiGo,otp_pct,91.5,10.0,dgca_traffic_2026_08.pdf
+2026-08-01,SpiceJet,SpiceJet,otp_pct,17.9,10.0,dgca_traffic_2026_08.pdf
+2026-09-01,Air India Group,Air India Group,cancellation_rate_pct,1.76,,dgca_traffic_2026_09.pdf
+2026-09-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.05,,dgca_traffic_2026_09.pdf
+2026-09-01,Alliance Air,Alliance Air,cancellation_rate_pct,4.55,,dgca_traffic_2026_09.pdf
+2026-09-01,Fly91,Fly91,cancellation_rate_pct,2.5,,dgca_traffic_2026_09.pdf
+2026-09-01,IndiGo,IndiGo,cancellation_rate_pct,0.41,,dgca_traffic_2026_09.pdf
+2026-09-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,15.56,,dgca_traffic_2026_09.pdf
+2026-09-01,Industry,Industry,cancellation_rate_pct,1.15,,dgca_traffic_2026_09.pdf
+2026-09-01,SpiceJet,SpiceJet,cancellation_rate_pct,20.29,,dgca_traffic_2026_09.pdf
+2026-09-01,Star Air,Star Air,cancellation_rate_pct,0.95,,dgca_traffic_2026_09.pdf
+2026-09-01,Air India Group,Air India Group,complaints_per_10k_pax,3.1,,dgca_traffic_2026_09.pdf
+2026-09-01,Akasa Air,Akasa Air,complaints_per_10k_pax,2.6,,dgca_traffic_2026_09.pdf
+2026-09-01,Alliance Air,Alliance Air,complaints_per_10k_pax,75.1,,dgca_traffic_2026_09.pdf
+2026-09-01,Fly91,Fly91,complaints_per_10k_pax,2.9,,dgca_traffic_2026_09.pdf
+2026-09-01,IndiGo,IndiGo,complaints_per_10k_pax,1.0,,dgca_traffic_2026_09.pdf
+2026-09-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2026_09.pdf
+2026-09-01,Industry,Industry,complaints_per_10k_pax,2.09,,dgca_traffic_2026_09.pdf
+2026-09-01,SpiceJet,SpiceJet,complaints_per_10k_pax,14.3,,dgca_traffic_2026_09.pdf
+2026-09-01,Star Air,Star Air,complaints_per_10k_pax,2.7,,dgca_traffic_2026_09.pdf
+2026-09-01,Air India Group,Air India Group,delay_over_2h_pct,1.24,,dgca_traffic_2026_09.pdf
+2026-09-01,Akasa Air,Akasa Air,delay_over_2h_pct,0.35,,dgca_traffic_2026_09.pdf
+2026-09-01,Alliance Air,Alliance Air,delay_over_2h_pct,5.96,,dgca_traffic_2026_09.pdf
+2026-09-01,Fly91,Fly91,delay_over_2h_pct,4.07,,dgca_traffic_2026_09.pdf
+2026-09-01,IndiGo,IndiGo,delay_over_2h_pct,0.5,,dgca_traffic_2026_09.pdf
+2026-09-01,IndiaOne Air,IndiaOne Air,delay_over_2h_pct,0.0,,dgca_traffic_2026_09.pdf
+2026-09-01,Industry,Industry,delay_over_2h_pct,1.19,,dgca_traffic_2026_09.pdf
+2026-09-01,SpiceJet,SpiceJet,delay_over_2h_pct,39.36,,dgca_traffic_2026_09.pdf
+2026-09-01,Star Air,Star Air,delay_over_2h_pct,1.78,,dgca_traffic_2026_09.pdf
+2026-09-01,Air India Group,Air India Group,otp_pct,81.7,10.0,dgca_traffic_2026_09.pdf
+2026-09-01,Akasa Air,Akasa Air,otp_pct,90.8,10.0,dgca_traffic_2026_09.pdf
+2026-09-01,Alliance Air,Alliance Air,otp_pct,75.0,10.0,dgca_traffic_2026_09.pdf
+2026-09-01,IndiGo,IndiGo,otp_pct,91.1,10.0,dgca_traffic_2026_09.pdf
+2026-09-01,SpiceJet,SpiceJet,otp_pct,16.6,10.0,dgca_traffic_2026_09.pdf
+2026-10-01,Air India Group,Air India Group,cancellation_rate_pct,0.75,,dgca_traffic_2026_10.pdf
+2026-10-01,Akasa Air,Akasa Air,cancellation_rate_pct,0.13,,dgca_traffic_2026_10.pdf
+2026-10-01,Alliance Air,Alliance Air,cancellation_rate_pct,4.01,,dgca_traffic_2026_10.pdf
+2026-10-01,Fly91,Fly91,cancellation_rate_pct,1.41,,dgca_traffic_2026_10.pdf
+2026-10-01,IndiGo,IndiGo,cancellation_rate_pct,0.4,,dgca_traffic_2026_10.pdf
+2026-10-01,IndiaOne Air,IndiaOne Air,cancellation_rate_pct,6.99,,dgca_traffic_2026_10.pdf
+2026-10-01,Industry,Industry,cancellation_rate_pct,0.84,,dgca_traffic_2026_10.pdf
+2026-10-01,SpiceJet,SpiceJet,cancellation_rate_pct,18.0,,dgca_traffic_2026_10.pdf
+2026-10-01,Star Air,Star Air,cancellation_rate_pct,1.89,,dgca_traffic_2026_10.pdf
+2026-10-01,Air India Group,Air India Group,complaints_per_10k_pax,3.8,,dgca_traffic_2026_10.pdf
+2026-10-01,Akasa Air,Akasa Air,complaints_per_10k_pax,1.9,,dgca_traffic_2026_10.pdf
+2026-10-01,Alliance Air,Alliance Air,complaints_per_10k_pax,109.1,,dgca_traffic_2026_10.pdf
+2026-10-01,Fly91,Fly91,complaints_per_10k_pax,3.3,,dgca_traffic_2026_10.pdf
+2026-10-01,IndiGo,IndiGo,complaints_per_10k_pax,0.8,,dgca_traffic_2026_10.pdf
+2026-10-01,IndiaOne Air,IndiaOne Air,complaints_per_10k_pax,0.0,,dgca_traffic_2026_10.pdf
+2026-10-01,Industry,Industry,complaints_per_10k_pax,2.04,,dgca_traffic_2026_10.pdf
+2026-10-01,SpiceJet,SpiceJet,complaints_per_10k_pax,6.4,,dgca_traffic_2026_10.pdf
+2026-10-01,Star Air,Star Air,complaints_per_10k_pax,2.7,,dgca_traffic_2026_10.pdf
+2026-10-01,Air India Group,Air India Group,delay_over_2h_pct,0.84,,dgca_traffic_2026_10.pdf
+2026-10-01,Akasa Air,Akasa Air,delay_over_2h_pct,0.64,,dgca_traffic_2026_10.pdf
+2026-10-01,Alliance Air,Alliance Air,delay_over_2h_pct,2.47,,dgca_traffic_2026_10.pdf
+2026-10-01,Fly91,Fly91,delay_over_2h_pct,2.85,,dgca_traffic_2026_10.pdf
+2026-10-01,IndiGo,IndiGo,delay_over_2h_pct,0.46,,dgca_traffic_2026_10.pdf
+2026-10-01,IndiaOne Air,IndiaOne Air,delay_over_2h_pct,0.0,,dgca_traffic_2026_10.pdf
+2026-10-01,Industry,Industry,delay_over_2h_pct,1.04,,dgca_traffic_2026_10.pdf
+2026-10-01,SpiceJet,SpiceJet,delay_over_2h_pct,33.78,,dgca_traffic_2026_10.pdf
+2026-10-01,Star Air,Star Air,delay_over_2h_pct,1.2,,dgca_traffic_2026_10.pdf
+2026-10-01,Air India Group,Air India Group,otp_pct,82.3,10.0,dgca_traffic_2026_10.pdf
+2026-10-01,Akasa Air,Akasa Air,otp_pct,85.9,10.0,dgca_traffic_2026_10.pdf
+2026-10-01,Alliance Air,Alliance Air,otp_pct,56.7,10.0,dgca_traffic_2026_10.pdf
+2026-10-01,IndiGo,IndiGo,otp_pct,86.5,10.0,dgca_traffic_2026_10.pdf
+2026-10-01,SpiceJet,SpiceJet,otp_pct,19.3,10.0,dgca_traffic_2026_10.pdf

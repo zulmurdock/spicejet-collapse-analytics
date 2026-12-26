@@ -1,0 +1,316 @@
+year,month,month_start,airline,airline_group,load_factor_pct,source_file
+2024,1,2024-01-01,AIX Connect,Air India Group,87.6,dgca_traffic_2024_12.pdf
+2024,1,2024-01-01,Air India,Air India Group,87.3,dgca_traffic_2024_12.pdf
+2024,1,2024-01-01,Akasa Air,Akasa Air,92.4,dgca_traffic_2024_12.pdf
+2024,1,2024-01-01,Alliance Air,Alliance Air,80.1,dgca_traffic_2024_12.pdf
+2024,1,2024-01-01,Flybig,Flybig,15.3,dgca_traffic_2024_12.pdf
+2024,1,2024-01-01,IndiGo,IndiGo,88.4,dgca_traffic_2024_12.pdf
+2024,1,2024-01-01,IndiaOne Air,IndiaOne Air,85.5,dgca_traffic_2024_12.pdf
+2024,1,2024-01-01,SpiceJet,SpiceJet,93.7,dgca_traffic_2024_12.pdf
+2024,1,2024-01-01,Star Air,Star Air,76.5,dgca_traffic_2024_12.pdf
+2024,1,2024-01-01,Vistara,Air India Group,94.2,dgca_traffic_2024_12.pdf
+2024,2,2024-02-01,AIX Connect,Air India Group,87.6,dgca_traffic_2024_12.pdf
+2024,2,2024-02-01,Air India,Air India Group,87.1,dgca_traffic_2024_12.pdf
+2024,2,2024-02-01,Akasa Air,Akasa Air,92.1,dgca_traffic_2024_12.pdf
+2024,2,2024-02-01,Alliance Air,Alliance Air,79.1,dgca_traffic_2024_12.pdf
+2024,2,2024-02-01,Flybig,Flybig,24.7,dgca_traffic_2024_12.pdf
+2024,2,2024-02-01,IndiGo,IndiGo,88.1,dgca_traffic_2024_12.pdf
+2024,2,2024-02-01,IndiaOne Air,IndiaOne Air,86.0,dgca_traffic_2024_12.pdf
+2024,2,2024-02-01,SpiceJet,SpiceJet,94.5,dgca_traffic_2024_12.pdf
+2024,2,2024-02-01,Star Air,Star Air,76.7,dgca_traffic_2024_12.pdf
+2024,2,2024-02-01,Vistara,Air India Group,94.6,dgca_traffic_2024_12.pdf
+2024,2,2024-02-01,Zoom Air,Zoom Air,15.2,dgca_traffic_2024_12.pdf
+2024,3,2024-03-01,AIX Connect,Air India Group,85.1,dgca_traffic_2024_12.pdf
+2024,3,2024-03-01,Air India,Air India Group,84.2,dgca_traffic_2024_12.pdf
+2024,3,2024-03-01,Akasa Air,Akasa Air,88.4,dgca_traffic_2024_12.pdf
+2024,3,2024-03-01,Alliance Air,Alliance Air,78.1,dgca_traffic_2024_12.pdf
+2024,3,2024-03-01,Fly91,Fly91,49.7,dgca_traffic_2024_12.pdf
+2024,3,2024-03-01,Flybig,Flybig,39.1,dgca_traffic_2024_12.pdf
+2024,3,2024-03-01,IndiGo,IndiGo,84.9,dgca_traffic_2024_12.pdf
+2024,3,2024-03-01,IndiaOne Air,IndiaOne Air,85.9,dgca_traffic_2024_12.pdf
+2024,3,2024-03-01,SpiceJet,SpiceJet,92.7,dgca_traffic_2024_12.pdf
+2024,3,2024-03-01,Star Air,Star Air,65.6,dgca_traffic_2024_12.pdf
+2024,3,2024-03-01,Vistara,Air India Group,92.4,dgca_traffic_2024_12.pdf
+2024,3,2024-03-01,Zoom Air,Zoom Air,5.5,dgca_traffic_2024_12.pdf
+2024,4,2024-04-01,AIX Connect,Air India Group,85.8,dgca_traffic_2024_12.pdf
+2024,4,2024-04-01,Air India,Air India Group,84.3,dgca_traffic_2024_12.pdf
+2024,4,2024-04-01,Akasa Air,Akasa Air,87.9,dgca_traffic_2024_12.pdf
+2024,4,2024-04-01,Alliance Air,Alliance Air,79.1,dgca_traffic_2024_12.pdf
+2024,4,2024-04-01,Fly91,Fly91,48.4,dgca_traffic_2024_12.pdf
+2024,4,2024-04-01,Flybig,Flybig,33.2,dgca_traffic_2024_12.pdf
+2024,4,2024-04-01,IndiGo,IndiGo,86.6,dgca_traffic_2024_12.pdf
+2024,4,2024-04-01,IndiaOne Air,IndiaOne Air,83.0,dgca_traffic_2024_12.pdf
+2024,4,2024-04-01,SpiceJet,SpiceJet,90.9,dgca_traffic_2024_12.pdf
+2024,4,2024-04-01,Star Air,Star Air,74.4,dgca_traffic_2024_12.pdf
+2024,4,2024-04-01,Vistara,Air India Group,90.9,dgca_traffic_2024_12.pdf
+2024,4,2024-04-01,Zoom Air,Zoom Air,0.6,dgca_traffic_2024_12.pdf
+2024,5,2024-05-01,AIX Connect,Air India Group,86.9,dgca_traffic_2024_12.pdf
+2024,5,2024-05-01,Air India,Air India Group,86.9,dgca_traffic_2024_12.pdf
+2024,5,2024-05-01,Akasa Air,Akasa Air,90.3,dgca_traffic_2024_12.pdf
+2024,5,2024-05-01,Alliance Air,Alliance Air,79.4,dgca_traffic_2024_12.pdf
+2024,5,2024-05-01,Fly91,Fly91,60.0,dgca_traffic_2024_12.pdf
+2024,5,2024-05-01,Flybig,Flybig,38.1,dgca_traffic_2024_12.pdf
+2024,5,2024-05-01,IndiGo,IndiGo,88.4,dgca_traffic_2024_12.pdf
+2024,5,2024-05-01,IndiaOne Air,IndiaOne Air,80.6,dgca_traffic_2024_12.pdf
+2024,5,2024-05-01,SpiceJet,SpiceJet,94.1,dgca_traffic_2024_12.pdf
+2024,5,2024-05-01,Star Air,Star Air,75.3,dgca_traffic_2024_12.pdf
+2024,5,2024-05-01,Vistara,Air India Group,93.4,dgca_traffic_2024_12.pdf
+2024,5,2024-05-01,Zoom Air,Zoom Air,0.3,dgca_traffic_2024_12.pdf
+2024,6,2024-06-01,AIX Connect,Air India Group,88.6,dgca_traffic_2024_12.pdf
+2024,6,2024-06-01,Air India,Air India Group,84.7,dgca_traffic_2024_12.pdf
+2024,6,2024-06-01,Akasa Air,Akasa Air,89.6,dgca_traffic_2024_12.pdf
+2024,6,2024-06-01,Alliance Air,Alliance Air,78.6,dgca_traffic_2024_12.pdf
+2024,6,2024-06-01,Fly91,Fly91,51.9,dgca_traffic_2024_12.pdf
+2024,6,2024-06-01,Flybig,Flybig,43.4,dgca_traffic_2024_12.pdf
+2024,6,2024-06-01,IndiGo,IndiGo,87.0,dgca_traffic_2024_12.pdf
+2024,6,2024-06-01,IndiaOne Air,IndiaOne Air,80.3,dgca_traffic_2024_12.pdf
+2024,6,2024-06-01,SpiceJet,SpiceJet,91.5,dgca_traffic_2024_12.pdf
+2024,6,2024-06-01,Star Air,Star Air,72.1,dgca_traffic_2024_12.pdf
+2024,6,2024-06-01,Vistara,Air India Group,91.0,dgca_traffic_2024_12.pdf
+2024,7,2024-07-01,AIX Connect,Air India Group,85.7,dgca_traffic_2024_12.pdf
+2024,7,2024-07-01,Air India,Air India Group,82.2,dgca_traffic_2024_12.pdf
+2024,7,2024-07-01,Akasa Air,Akasa Air,86.4,dgca_traffic_2024_12.pdf
+2024,7,2024-07-01,Alliance Air,Alliance Air,75.6,dgca_traffic_2024_12.pdf
+2024,7,2024-07-01,Fly91,Fly91,52.0,dgca_traffic_2024_12.pdf
+2024,7,2024-07-01,Flybig,Flybig,19.5,dgca_traffic_2024_12.pdf
+2024,7,2024-07-01,IndiGo,IndiGo,84.6,dgca_traffic_2024_12.pdf
+2024,7,2024-07-01,IndiaOne Air,IndiaOne Air,72.7,dgca_traffic_2024_12.pdf
+2024,7,2024-07-01,SpiceJet,SpiceJet,90.3,dgca_traffic_2024_12.pdf
+2024,7,2024-07-01,Star Air,Star Air,69.7,dgca_traffic_2024_12.pdf
+2024,7,2024-07-01,Vistara,Air India Group,90.0,dgca_traffic_2024_12.pdf
+2024,8,2024-08-01,AIX Connect,Air India Group,84.4,dgca_traffic_2024_12.pdf
+2024,8,2024-08-01,Air India,Air India Group,80.1,dgca_traffic_2024_12.pdf
+2024,8,2024-08-01,Akasa Air,Akasa Air,85.5,dgca_traffic_2024_12.pdf
+2024,8,2024-08-01,Alliance Air,Alliance Air,73.3,dgca_traffic_2024_12.pdf
+2024,8,2024-08-01,Fly91,Fly91,53.6,dgca_traffic_2024_12.pdf
+2024,8,2024-08-01,Flybig,Flybig,35.7,dgca_traffic_2024_12.pdf
+2024,8,2024-08-01,IndiGo,IndiGo,82.3,dgca_traffic_2024_12.pdf
+2024,8,2024-08-01,IndiaOne Air,IndiaOne Air,72.2,dgca_traffic_2024_12.pdf
+2024,8,2024-08-01,SpiceJet,SpiceJet,81.0,dgca_traffic_2024_12.pdf
+2024,8,2024-08-01,Star Air,Star Air,74.3,dgca_traffic_2024_12.pdf
+2024,8,2024-08-01,Vistara,Air India Group,88.7,dgca_traffic_2024_12.pdf
+2024,9,2024-09-01,AIX Connect,Air India Group,81.6,dgca_traffic_2024_12.pdf
+2024,9,2024-09-01,Air India,Air India Group,80.1,dgca_traffic_2024_12.pdf
+2024,9,2024-09-01,Akasa Air,Akasa Air,85.9,dgca_traffic_2024_12.pdf
+2024,9,2024-09-01,Alliance Air,Alliance Air,73.1,dgca_traffic_2024_12.pdf
+2024,9,2024-09-01,Fly91,Fly91,58.5,dgca_traffic_2024_12.pdf
+2024,9,2024-09-01,Flybig,Flybig,32.9,dgca_traffic_2024_12.pdf
+2024,9,2024-09-01,IndiGo,IndiGo,82.6,dgca_traffic_2024_12.pdf
+2024,9,2024-09-01,IndiaOne Air,IndiaOne Air,74.4,dgca_traffic_2024_12.pdf
+2024,9,2024-09-01,SpiceJet,SpiceJet,80.4,dgca_traffic_2024_12.pdf
+2024,9,2024-09-01,Star Air,Star Air,66.7,dgca_traffic_2024_12.pdf
+2024,9,2024-09-01,Vistara,Air India Group,90.9,dgca_traffic_2024_12.pdf
+2024,10,2024-10-01,Air India,Air India Group,80.8,dgca_traffic_2024_12.pdf
+2024,10,2024-10-01,Akasa Air,Akasa Air,85.7,dgca_traffic_2024_12.pdf
+2024,10,2024-10-01,Alliance Air,Alliance Air,73.9,dgca_traffic_2024_12.pdf
+2024,10,2024-10-01,Fly91,Fly91,63.5,dgca_traffic_2024_12.pdf
+2024,10,2024-10-01,Flybig,Flybig,33.2,dgca_traffic_2024_12.pdf
+2024,10,2024-10-01,IndiGo,IndiGo,82.3,dgca_traffic_2024_12.pdf
+2024,10,2024-10-01,IndiaOne Air,IndiaOne Air,76.5,dgca_traffic_2024_12.pdf
+2024,10,2024-10-01,SpiceJet,SpiceJet,81.0,dgca_traffic_2024_12.pdf
+2024,10,2024-10-01,Star Air,Star Air,72.5,dgca_traffic_2024_12.pdf
+2024,10,2024-10-01,Vistara,Air India Group,86.1,dgca_traffic_2024_12.pdf
+2024,11,2024-11-01,Air India,Air India Group,87.3,dgca_traffic_2024_12.pdf
+2024,11,2024-11-01,Akasa Air,Akasa Air,92.6,dgca_traffic_2024_12.pdf
+2024,11,2024-11-01,Alliance Air,Alliance Air,74.3,dgca_traffic_2024_12.pdf
+2024,11,2024-11-01,Fly91,Fly91,73.8,dgca_traffic_2024_12.pdf
+2024,11,2024-11-01,Flybig,Flybig,35.6,dgca_traffic_2024_12.pdf
+2024,11,2024-11-01,IndiGo,IndiGo,90.3,dgca_traffic_2024_12.pdf
+2024,11,2024-11-01,IndiaOne Air,IndiaOne Air,82.9,dgca_traffic_2024_12.pdf
+2024,11,2024-11-01,SpiceJet,SpiceJet,87.9,dgca_traffic_2024_12.pdf
+2024,11,2024-11-01,Star Air,Star Air,73.4,dgca_traffic_2024_12.pdf
+2024,11,2024-11-01,Vistara,Air India Group,88.0,dgca_traffic_2024_12.pdf
+2024,12,2024-12-01,Air India,Air India Group,84.7,dgca_traffic_2024_12.pdf
+2024,12,2024-12-01,Akasa Air,Akasa Air,93.3,dgca_traffic_2024_12.pdf
+2024,12,2024-12-01,Alliance Air,Alliance Air,77.7,dgca_traffic_2024_12.pdf
+2024,12,2024-12-01,Fly91,Fly91,82.7,dgca_traffic_2024_12.pdf
+2024,12,2024-12-01,Flybig,Flybig,20.9,dgca_traffic_2024_12.pdf
+2024,12,2024-12-01,IndiGo,IndiGo,90.6,dgca_traffic_2024_12.pdf
+2024,12,2024-12-01,IndiaOne Air,IndiaOne Air,87.2,dgca_traffic_2024_12.pdf
+2024,12,2024-12-01,SpiceJet,SpiceJet,87.4,dgca_traffic_2024_12.pdf
+2024,12,2024-12-01,Star Air,Star Air,78.3,dgca_traffic_2024_12.pdf
+2025,1,2025-01-01,Air India Group,Air India Group,84.4,dgca_traffic_2025_12.pdf
+2025,1,2025-01-01,Akasa Air,Akasa Air,93.7,dgca_traffic_2025_12.pdf
+2025,1,2025-01-01,Alliance Air,Alliance Air,77.6,dgca_traffic_2025_12.pdf
+2025,1,2025-01-01,Fly91,Fly91,82.0,dgca_traffic_2025_12.pdf
+2025,1,2025-01-01,Flybig,Flybig,22.7,dgca_traffic_2025_12.pdf
+2025,1,2025-01-01,IndiGo,IndiGo,89.8,dgca_traffic_2025_12.pdf
+2025,1,2025-01-01,IndiaOne Air,IndiaOne Air,80.9,dgca_traffic_2025_12.pdf
+2025,1,2025-01-01,SpiceJet,SpiceJet,87.1,dgca_traffic_2025_12.pdf
+2025,1,2025-01-01,Star Air,Star Air,79.6,dgca_traffic_2025_12.pdf
+2025,2,2025-02-01,Air India Group,Air India Group,87.2,dgca_traffic_2025_12.pdf
+2025,2,2025-02-01,Akasa Air,Akasa Air,95.1,dgca_traffic_2025_12.pdf
+2025,2,2025-02-01,Alliance Air,Alliance Air,83.0,dgca_traffic_2025_12.pdf
+2025,2,2025-02-01,Fly91,Fly91,82.9,dgca_traffic_2025_12.pdf
+2025,2,2025-02-01,Flybig,Flybig,27.2,dgca_traffic_2025_12.pdf
+2025,2,2025-02-01,IndiGo,IndiGo,91.7,dgca_traffic_2025_12.pdf
+2025,2,2025-02-01,IndiaOne Air,IndiaOne Air,82.8,dgca_traffic_2025_12.pdf
+2025,2,2025-02-01,SpiceJet,SpiceJet,91.2,dgca_traffic_2025_12.pdf
+2025,2,2025-02-01,Star Air,Star Air,83.1,dgca_traffic_2025_12.pdf
+2025,3,2025-03-01,Air India Group,Air India Group,80.6,dgca_traffic_2025_12.pdf
+2025,3,2025-03-01,Akasa Air,Akasa Air,92.5,dgca_traffic_2025_12.pdf
+2025,3,2025-03-01,Alliance Air,Alliance Air,75.9,dgca_traffic_2025_12.pdf
+2025,3,2025-03-01,Fly91,Fly91,76.4,dgca_traffic_2025_12.pdf
+2025,3,2025-03-01,Flybig,Flybig,26.4,dgca_traffic_2025_12.pdf
+2025,3,2025-03-01,IndiGo,IndiGo,84.6,dgca_traffic_2025_12.pdf
+2025,3,2025-03-01,IndiaOne Air,IndiaOne Air,82.0,dgca_traffic_2025_12.pdf
+2025,3,2025-03-01,SpiceJet,SpiceJet,84.8,dgca_traffic_2025_12.pdf
+2025,3,2025-03-01,Star Air,Star Air,73.8,dgca_traffic_2025_12.pdf
+2025,4,2025-04-01,Air India Group,Air India Group,83.3,dgca_traffic_2025_12.pdf
+2025,4,2025-04-01,Akasa Air,Akasa Air,93.0,dgca_traffic_2025_12.pdf
+2025,4,2025-04-01,Alliance Air,Alliance Air,75.8,dgca_traffic_2025_12.pdf
+2025,4,2025-04-01,Fly91,Fly91,82.6,dgca_traffic_2025_12.pdf
+2025,4,2025-04-01,Flybig,Flybig,30.2,dgca_traffic_2025_12.pdf
+2025,4,2025-04-01,IndiGo,IndiGo,86.9,dgca_traffic_2025_12.pdf
+2025,4,2025-04-01,IndiaOne Air,IndiaOne Air,81.3,dgca_traffic_2025_12.pdf
+2025,4,2025-04-01,SpiceJet,SpiceJet,86.0,dgca_traffic_2025_12.pdf
+2025,4,2025-04-01,Star Air,Star Air,79.7,dgca_traffic_2025_12.pdf
+2025,5,2025-05-01,Air India Group,Air India Group,80.2,dgca_traffic_2025_12.pdf
+2025,5,2025-05-01,Akasa Air,Akasa Air,91.4,dgca_traffic_2025_12.pdf
+2025,5,2025-05-01,Alliance Air,Alliance Air,74.0,dgca_traffic_2025_12.pdf
+2025,5,2025-05-01,Fly91,Fly91,87.6,dgca_traffic_2025_12.pdf
+2025,5,2025-05-01,Flybig,Flybig,28.6,dgca_traffic_2025_12.pdf
+2025,5,2025-05-01,IndiGo,IndiGo,85.1,dgca_traffic_2025_12.pdf
+2025,5,2025-05-01,IndiaOne Air,IndiaOne Air,81.1,dgca_traffic_2025_12.pdf
+2025,5,2025-05-01,SpiceJet,SpiceJet,84.0,dgca_traffic_2025_12.pdf
+2025,5,2025-05-01,Star Air,Star Air,75.1,dgca_traffic_2025_12.pdf
+2025,6,2025-06-01,Air India Group,Air India Group,81.5,dgca_traffic_2025_12.pdf
+2025,6,2025-06-01,Akasa Air,Akasa Air,91.4,dgca_traffic_2025_12.pdf
+2025,6,2025-06-01,Alliance Air,Alliance Air,67.9,dgca_traffic_2025_12.pdf
+2025,6,2025-06-01,Fly91,Fly91,66.4,dgca_traffic_2025_12.pdf
+2025,6,2025-06-01,Flybig,Flybig,21.8,dgca_traffic_2025_12.pdf
+2025,6,2025-06-01,IndiGo,IndiGo,85.4,dgca_traffic_2025_12.pdf
+2025,6,2025-06-01,IndiaOne Air,IndiaOne Air,74.5,dgca_traffic_2025_12.pdf
+2025,6,2025-06-01,SpiceJet,SpiceJet,85.2,dgca_traffic_2025_12.pdf
+2025,6,2025-06-01,Star Air,Star Air,69.8,dgca_traffic_2025_12.pdf
+2025,7,2025-07-01,Air India Group,Air India Group,78.6,dgca_traffic_2025_12.pdf
+2025,7,2025-07-01,Akasa Air,Akasa Air,90.2,dgca_traffic_2025_12.pdf
+2025,7,2025-07-01,Alliance Air,Alliance Air,62.8,dgca_traffic_2025_12.pdf
+2025,7,2025-07-01,Fly91,Fly91,70.0,dgca_traffic_2025_12.pdf
+2025,7,2025-07-01,Flybig,Flybig,19.5,dgca_traffic_2025_12.pdf
+2025,7,2025-07-01,IndiGo,IndiGo,84.1,dgca_traffic_2025_12.pdf
+2025,7,2025-07-01,IndiaOne Air,IndiaOne Air,60.4,dgca_traffic_2025_12.pdf
+2025,7,2025-07-01,SpiceJet,SpiceJet,84.2,dgca_traffic_2025_12.pdf
+2025,7,2025-07-01,Star Air,Star Air,69.9,dgca_traffic_2025_12.pdf
+2025,8,2025-08-01,Air India Group,Air India Group,81.8,dgca_traffic_2025_12.pdf
+2025,8,2025-08-01,Akasa Air,Akasa Air,91.0,dgca_traffic_2025_12.pdf
+2025,8,2025-08-01,Alliance Air,Alliance Air,68.7,dgca_traffic_2025_12.pdf
+2025,8,2025-08-01,Fly91,Fly91,77.3,dgca_traffic_2025_12.pdf
+2025,8,2025-08-01,Flybig,Flybig,26.8,dgca_traffic_2025_12.pdf
+2025,8,2025-08-01,IndiGo,IndiGo,84.6,dgca_traffic_2025_12.pdf
+2025,8,2025-08-01,IndiaOne Air,IndiaOne Air,69.4,dgca_traffic_2025_12.pdf
+2025,8,2025-08-01,SpiceJet,SpiceJet,87.0,dgca_traffic_2025_12.pdf
+2025,8,2025-08-01,Star Air,Star Air,72.5,dgca_traffic_2025_12.pdf
+2025,9,2025-09-01,Air India Group,Air India Group,79.4,dgca_traffic_2025_12.pdf
+2025,9,2025-09-01,Akasa Air,Akasa Air,91.8,dgca_traffic_2025_12.pdf
+2025,9,2025-09-01,Alliance Air,Alliance Air,66.9,dgca_traffic_2025_12.pdf
+2025,9,2025-09-01,Fly91,Fly91,75.0,dgca_traffic_2025_12.pdf
+2025,9,2025-09-01,Flybig,Flybig,20.1,dgca_traffic_2025_12.pdf
+2025,9,2025-09-01,IndiGo,IndiGo,81.5,dgca_traffic_2025_12.pdf
+2025,9,2025-09-01,IndiaOne Air,IndiaOne Air,72.7,dgca_traffic_2025_12.pdf
+2025,9,2025-09-01,SpiceJet,SpiceJet,84.6,dgca_traffic_2025_12.pdf
+2025,9,2025-09-01,Star Air,Star Air,65.2,dgca_traffic_2025_12.pdf
+2025,10,2025-10-01,Air India Group,Air India Group,77.3,dgca_traffic_2025_12.pdf
+2025,10,2025-10-01,Akasa Air,Akasa Air,91.2,dgca_traffic_2025_12.pdf
+2025,10,2025-10-01,Alliance Air,Alliance Air,68.2,dgca_traffic_2025_12.pdf
+2025,10,2025-10-01,Fly91,Fly91,82.9,dgca_traffic_2025_12.pdf
+2025,10,2025-10-01,IndiGo,IndiGo,82.4,dgca_traffic_2025_12.pdf
+2025,10,2025-10-01,IndiaOne Air,IndiaOne Air,82.3,dgca_traffic_2025_12.pdf
+2025,10,2025-10-01,SpiceJet,SpiceJet,82.2,dgca_traffic_2025_12.pdf
+2025,10,2025-10-01,Star Air,Star Air,74.5,dgca_traffic_2025_12.pdf
+2025,11,2025-11-01,Air India Group,Air India Group,87.5,dgca_traffic_2025_12.pdf
+2025,11,2025-11-01,Akasa Air,Akasa Air,93.8,dgca_traffic_2025_12.pdf
+2025,11,2025-11-01,Alliance Air,Alliance Air,63.7,dgca_traffic_2025_12.pdf
+2025,11,2025-11-01,Fly91,Fly91,82.0,dgca_traffic_2025_12.pdf
+2025,11,2025-11-01,IndiGo,IndiGo,88.7,dgca_traffic_2025_12.pdf
+2025,11,2025-11-01,IndiaOne Air,IndiaOne Air,82.7,dgca_traffic_2025_12.pdf
+2025,11,2025-11-01,SpiceJet,SpiceJet,87.7,dgca_traffic_2025_12.pdf
+2025,11,2025-11-01,Star Air,Star Air,72.9,dgca_traffic_2025_12.pdf
+2025,12,2025-12-01,Air India Group,Air India Group,89.5,dgca_traffic_2025_12.pdf
+2025,12,2025-12-01,Akasa Air,Akasa Air,95.2,dgca_traffic_2025_12.pdf
+2025,12,2025-12-01,Alliance Air,Alliance Air,71.0,dgca_traffic_2025_12.pdf
+2025,12,2025-12-01,Fly91,Fly91,83.7,dgca_traffic_2025_12.pdf
+2025,12,2025-12-01,IndiGo,IndiGo,88.1,dgca_traffic_2025_12.pdf
+2025,12,2025-12-01,IndiaOne Air,IndiaOne Air,82.9,dgca_traffic_2025_12.pdf
+2025,12,2025-12-01,SpiceJet,SpiceJet,87.5,dgca_traffic_2025_12.pdf
+2025,12,2025-12-01,Star Air,Star Air,79.9,dgca_traffic_2025_12.pdf
+2026,1,2026-01-01,Air India Group,Air India Group,86.5,dgca_traffic_2026_10.pdf
+2026,1,2026-01-01,Akasa Air,Akasa Air,93.2,dgca_traffic_2026_10.pdf
+2026,1,2026-01-01,Alliance Air,Alliance Air,64.8,dgca_traffic_2026_10.pdf
+2026,1,2026-01-01,Fly91,Fly91,80.3,dgca_traffic_2026_10.pdf
+2026,1,2026-01-01,IndiGo,IndiGo,87.7,dgca_traffic_2026_10.pdf
+2026,1,2026-01-01,IndiaOne Air,IndiaOne Air,69.6,dgca_traffic_2026_10.pdf
+2026,1,2026-01-01,SpiceJet,SpiceJet,85.9,dgca_traffic_2026_10.pdf
+2026,1,2026-01-01,Star Air,Star Air,77.7,dgca_traffic_2026_10.pdf
+2026,2,2026-02-01,Air India Group,Air India Group,88.3,dgca_traffic_2026_10.pdf
+2026,2,2026-02-01,Akasa Air,Akasa Air,93.3,dgca_traffic_2026_10.pdf
+2026,2,2026-02-01,Alliance Air,Alliance Air,65.8,dgca_traffic_2026_10.pdf
+2026,2,2026-02-01,Fly91,Fly91,76.1,dgca_traffic_2026_10.pdf
+2026,2,2026-02-01,IndiGo,IndiGo,89.6,dgca_traffic_2026_10.pdf
+2026,2,2026-02-01,IndiaOne Air,IndiaOne Air,53.0,dgca_traffic_2026_10.pdf
+2026,2,2026-02-01,SpiceJet,SpiceJet,89.0,dgca_traffic_2026_10.pdf
+2026,2,2026-02-01,Star Air,Star Air,79.1,dgca_traffic_2026_10.pdf
+2026,3,2026-03-01,Air India Group,Air India Group,82.3,dgca_traffic_2026_10.pdf
+2026,3,2026-03-01,Akasa Air,Akasa Air,90.5,dgca_traffic_2026_10.pdf
+2026,3,2026-03-01,Alliance Air,Alliance Air,60.6,dgca_traffic_2026_10.pdf
+2026,3,2026-03-01,Fly91,Fly91,69.8,dgca_traffic_2026_10.pdf
+2026,3,2026-03-01,IndiGo,IndiGo,83.5,dgca_traffic_2026_10.pdf
+2026,3,2026-03-01,IndiaOne Air,IndiaOne Air,51.1,dgca_traffic_2026_10.pdf
+2026,3,2026-03-01,SpiceJet,SpiceJet,82.8,dgca_traffic_2026_10.pdf
+2026,3,2026-03-01,Star Air,Star Air,69.7,dgca_traffic_2026_10.pdf
+2026,4,2026-04-01,Air India Group,Air India Group,78.5,dgca_traffic_2026_10.pdf
+2026,4,2026-04-01,Akasa Air,Akasa Air,91.8,dgca_traffic_2026_10.pdf
+2026,4,2026-04-01,Alliance Air,Alliance Air,61.1,dgca_traffic_2026_10.pdf
+2026,4,2026-04-01,Fly91,Fly91,65.7,dgca_traffic_2026_10.pdf
+2026,4,2026-04-01,IndiGo,IndiGo,82.7,dgca_traffic_2026_10.pdf
+2026,4,2026-04-01,IndiaOne Air,IndiaOne Air,52.1,dgca_traffic_2026_10.pdf
+2026,4,2026-04-01,SpiceJet,SpiceJet,80.7,dgca_traffic_2026_10.pdf
+2026,4,2026-04-01,Star Air,Star Air,72.3,dgca_traffic_2026_10.pdf
+2026,5,2026-05-01,Air India Group,Air India Group,83.5,dgca_traffic_2026_10.pdf
+2026,5,2026-05-01,Akasa Air,Akasa Air,92.5,dgca_traffic_2026_10.pdf
+2026,5,2026-05-01,Alliance Air,Alliance Air,61.2,dgca_traffic_2026_10.pdf
+2026,5,2026-05-01,Fly91,Fly91,69.3,dgca_traffic_2026_10.pdf
+2026,5,2026-05-01,IndiGo,IndiGo,86.4,dgca_traffic_2026_10.pdf
+2026,5,2026-05-01,IndiaOne Air,IndiaOne Air,53.5,dgca_traffic_2026_10.pdf
+2026,5,2026-05-01,SpiceJet,SpiceJet,87.4,dgca_traffic_2026_10.pdf
+2026,5,2026-05-01,Star Air,Star Air,76.1,dgca_traffic_2026_10.pdf
+2026,6,2026-06-01,Air India Group,Air India Group,85.5,dgca_traffic_2026_10.pdf
+2026,6,2026-06-01,Akasa Air,Akasa Air,92.2,dgca_traffic_2026_10.pdf
+2026,6,2026-06-01,Alliance Air,Alliance Air,61.7,dgca_traffic_2026_10.pdf
+2026,6,2026-06-01,Fly91,Fly91,73.2,dgca_traffic_2026_10.pdf
+2026,6,2026-06-01,IndiGo,IndiGo,85.1,dgca_traffic_2026_10.pdf
+2026,6,2026-06-01,IndiaOne Air,IndiaOne Air,59.3,dgca_traffic_2026_10.pdf
+2026,6,2026-06-01,SpiceJet,SpiceJet,87.8,dgca_traffic_2026_10.pdf
+2026,6,2026-06-01,Star Air,Star Air,75.0,dgca_traffic_2026_10.pdf
+2026,7,2026-07-01,Air India Group,Air India Group,83.2,dgca_traffic_2026_10.pdf
+2026,7,2026-07-01,Akasa Air,Akasa Air,91.9,dgca_traffic_2026_10.pdf
+2026,7,2026-07-01,Alliance Air,Alliance Air,59.5,dgca_traffic_2026_10.pdf
+2026,7,2026-07-01,Fly91,Fly91,74.7,dgca_traffic_2026_10.pdf
+2026,7,2026-07-01,IndiGo,IndiGo,82.4,dgca_traffic_2026_10.pdf
+2026,7,2026-07-01,IndiaOne Air,IndiaOne Air,44.5,dgca_traffic_2026_10.pdf
+2026,7,2026-07-01,SpiceJet,SpiceJet,84.1,dgca_traffic_2026_10.pdf
+2026,7,2026-07-01,Star Air,Star Air,74.3,dgca_traffic_2026_10.pdf
+2026,8,2026-08-01,Air India Group,Air India Group,77.0,dgca_traffic_2026_10.pdf
+2026,8,2026-08-01,Akasa Air,Akasa Air,87.6,dgca_traffic_2026_10.pdf
+2026,8,2026-08-01,Alliance Air,Alliance Air,58.8,dgca_traffic_2026_10.pdf
+2026,8,2026-08-01,Fly91,Fly91,75.0,dgca_traffic_2026_10.pdf
+2026,8,2026-08-01,IndiGo,IndiGo,79.2,dgca_traffic_2026_10.pdf
+2026,8,2026-08-01,IndiaOne Air,IndiaOne Air,47.5,dgca_traffic_2026_10.pdf
+2026,8,2026-08-01,SpiceJet,SpiceJet,79.9,dgca_traffic_2026_10.pdf
+2026,8,2026-08-01,Star Air,Star Air,73.6,dgca_traffic_2026_10.pdf
+2026,9,2026-09-01,Air India Group,Air India Group,79.9,dgca_traffic_2026_10.pdf
+2026,9,2026-09-01,Akasa Air,Akasa Air,88.1,dgca_traffic_2026_10.pdf
+2026,9,2026-09-01,Alliance Air,Alliance Air,59.0,dgca_traffic_2026_10.pdf
+2026,9,2026-09-01,Fly91,Fly91,77.6,dgca_traffic_2026_10.pdf
+2026,9,2026-09-01,IndiGo,IndiGo,81.1,dgca_traffic_2026_10.pdf
+2026,9,2026-09-01,IndiaOne Air,IndiaOne Air,54.3,dgca_traffic_2026_10.pdf
+2026,9,2026-09-01,SpiceJet,SpiceJet,78.8,dgca_traffic_2026_10.pdf
+2026,9,2026-09-01,Star Air,Star Air,73.9,dgca_traffic_2026_10.pdf
+2026,10,2026-10-01,Air India Group,Air India Group,79.6,dgca_traffic_2026_10.pdf
+2026,10,2026-10-01,Akasa Air,Akasa Air,87.1,dgca_traffic_2026_10.pdf
+2026,10,2026-10-01,Alliance Air,Alliance Air,63.0,dgca_traffic_2026_10.pdf
+2026,10,2026-10-01,Fly91,Fly91,79.9,dgca_traffic_2026_10.pdf
+2026,10,2026-10-01,IndiGo,IndiGo,79.9,dgca_traffic_2026_10.pdf
+2026,10,2026-10-01,IndiaOne Air,IndiaOne Air,60.5,dgca_traffic_2026_10.pdf
+2026,10,2026-10-01,SpiceJet,SpiceJet,80.5,dgca_traffic_2026_10.pdf
+2026,10,2026-10-01,Star Air,Star Air,73.9,dgca_traffic_2026_10.pdf

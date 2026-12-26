@@ -1,0 +1,70 @@
+fiscal_year,airline,airline_group,passengers,pax_load_factor_pct,is_provisional,handbook,source_file
+2021-22,AIX Connect,Air India Group,4785571.0,70.1,False,2022-23,HANDBOOK_2022-23.docx
+2021-22,Air India,Air India Group,8166932.0,68.6,False,2022-23,HANDBOOK_2022-23.docx
+2021-22,Air India Express,Air India Group,17893.0,50.4,False,2022-23,HANDBOOK_2022-23.docx
+2021-22,Air Taxi,Air Taxi,221.0,34.7,False,2022-23,HANDBOOK_2022-23.docx
+2021-22,Akasa Air,Akasa Air,,,False,2022-23,HANDBOOK_2022-23.docx
+2021-22,Alliance Air,Alliance Air,1077709.0,59.8,False,2022-23,HANDBOOK_2022-23.docx
+2021-22,Flybig,Flybig,81268.0,51.1,False,2022-23,HANDBOOK_2022-23.docx
+2021-22,Go First,Go First,7970284.0,75.1,False,2022-23,HANDBOOK_2022-23.docx
+2021-22,IndiGo,IndiGo,46606224.0,73.5,False,2022-23,HANDBOOK_2022-23.docx
+2021-22,IndiaOne Air,IndiaOne Air,,,False,2022-23,HANDBOOK_2022-23.docx
+2021-22,Pawan Hans,Pawan Hans,1530.0,23.7,False,2022-23,HANDBOOK_2022-23.docx
+2021-22,SpiceJet,SpiceJet,8386574.0,80.4,False,2022-23,HANDBOOK_2022-23.docx
+2021-22,Star Air,Star Air,199633.0,73.5,False,2022-23,HANDBOOK_2022-23.docx
+2021-22,TruJet,TruJet,147549.0,47.1,False,2022-23,HANDBOOK_2022-23.docx
+2021-22,Vistara,Air India Group,6743071.0,73.2,False,2022-23,HANDBOOK_2022-23.docx
+2022-23,AIX Connect,Air India Group,8986255.0,83.1,False,2023-24,HANDBOOK_2023-24_Final_Draft.docx
+2022-23,Air India,Air India Group,11696923.0,81.8,False,2023-24,HANDBOOK_2023-24_Final_Draft.docx
+2022-23,Air India Express,Air India Group,8483.0,55.3,False,2023-24,HANDBOOK_2023-24_Final_Draft.docx
+2022-23,Air Taxi,Air Taxi,,,False,2022-23,HANDBOOK_2022-23.docx
+2022-23,Akasa Air,Akasa Air,1913714.0,79.6,False,2023-24,HANDBOOK_2023-24_Final_Draft.docx
+2022-23,Alliance Air,Alliance Air,1595308.0,66.8,False,2023-24,HANDBOOK_2023-24_Final_Draft.docx
+2022-23,Fly91,Fly91,,0.0,False,2023-24,HANDBOOK_2023-24_Final_Draft.docx
+2022-23,Flybig,Flybig,255592.0,58.6,False,2023-24,HANDBOOK_2023-24_Final_Draft.docx
+2022-23,Go First,Go First,11398881.0,85.7,False,2023-24,HANDBOOK_2023-24_Final_Draft.docx
+2022-23,IndiGo,IndiGo,76708825.0,82.3,False,2023-24,HANDBOOK_2023-24_Final_Draft.docx
+2022-23,IndiaOne Air,IndiaOne Air,5534.0,85.2,False,2023-24,HANDBOOK_2023-24_Final_Draft.docx
+2022-23,Pawan Hans,Pawan Hans,,,False,2022-23,HANDBOOK_2022-23.docx
+2022-23,SpiceJet,SpiceJet,10749350.0,88.6,False,2023-24,HANDBOOK_2023-24_Final_Draft.docx
+2022-23,Star Air,Star Air,226628.0,80.1,False,2023-24,HANDBOOK_2023-24_Final_Draft.docx
+2022-23,TruJet,TruJet,,,False,2022-23,HANDBOOK_2022-23.docx
+2022-23,Vistara,Air India Group,12483163.0,87.4,False,2023-24,HANDBOOK_2023-24_Final_Draft.docx
+2023-24,AIX Connect,Air India Group,10482064.0,86.6,False,2024-25,HANDBOOK_2024-25.docx
+2023-24,Air India,Air India Group,14982654.0,86.8,False,2024-25,HANDBOOK_2024-25.docx
+2023-24,Air India Express,Air India Group,1364335.0,81.4,False,2024-25,HANDBOOK_2024-25.docx
+2023-24,Akasa Air,Akasa Air,6845064.0,89.4,False,2024-25,HANDBOOK_2024-25.docx
+2023-24,Alliance Air,Alliance Air,1624872.0,74.1,False,2024-25,HANDBOOK_2024-25.docx
+2023-24,Fly91,Fly91,1351.0,49.7,False,2024-25,HANDBOOK_2024-25.docx
+2023-24,Flybig,Flybig,155542.0,61.1,False,2024-25,HANDBOOK_2024-25.docx
+2023-24,Go First,Go First,877076.0,91.2,False,2024-25,HANDBOOK_2024-25.docx
+2023-24,IndiGo,IndiGo,94627784.0,86.8,False,2024-25,HANDBOOK_2024-25.docx
+2023-24,IndiaOne Air,IndiaOne Air,22440.0,83.5,False,2024-25,HANDBOOK_2024-25.docx
+2023-24,SpiceJet,SpiceJet,7892153.0,92.3,False,2024-25,HANDBOOK_2024-25.docx
+2023-24,Star Air,Star Air,417839.0,75.3,False,2024-25,HANDBOOK_2024-25.docx
+2023-24,Vistara,Air India Group,14381508.0,91.8,False,2024-25,HANDBOOK_2024-25.docx
+2024-25,AIX Connect,Air India Group,3760720.0,85.6,False,2025-26,HANDBOOK_2025-26.docx
+2024-25,Air India,Air India Group,22495187.0,83.8,False,2025-26,HANDBOOK_2025-26.docx
+2024-25,Air India Express,Air India Group,10492062.0,83.8,False,2025-26,HANDBOOK_2025-26.docx
+2024-25,Akasa Air,Akasa Air,7683824.0,90.1,False,2025-26,HANDBOOK_2025-26.docx
+2024-25,Alliance Air,Alliance Air,1284387.0,76.8,False,2025-26,HANDBOOK_2025-26.docx
+2024-25,Fly91,Fly91,170523.0,69.0,False,2025-26,HANDBOOK_2025-26.docx
+2024-25,Flybig,Flybig,16992.0,30.5,False,2025-26,HANDBOOK_2025-26.docx
+2024-25,Go First,Go First,,0.0,True,2024-25,HANDBOOK_2024-25.docx
+2024-25,IndiGo,IndiGo,104247077.0,79.9,False,2025-26,HANDBOOK_2025-26.docx
+2024-25,IndiaOne Air,IndiaOne Air,28615.0,0.0,False,2025-26,HANDBOOK_2025-26.docx
+2024-25,SpiceJet,SpiceJet,5305995.0,86.8,False,2025-26,HANDBOOK_2025-26.docx
+2024-25,Star Air,Star Air,677627.0,88.0,False,2025-26,HANDBOOK_2025-26.docx
+2024-25,Vistara,Air India Group,9378683.0,90.0,False,2025-26,HANDBOOK_2025-26.docx
+2025-26,AIX Connect,Air India Group,,,True,2025-26,HANDBOOK_2025-26.docx
+2025-26,Air India,Air India Group,25696002.0,82.7,True,2025-26,HANDBOOK_2025-26.docx
+2025-26,Air India Express,Air India Group,19433126.0,83.6,True,2025-26,HANDBOOK_2025-26.docx
+2025-26,Akasa Air,Akasa Air,8624456.0,92.1,True,2025-26,HANDBOOK_2025-26.docx
+2025-26,Alliance Air,Alliance Air,632238.0,67.6,True,2025-26,HANDBOOK_2025-26.docx
+2025-26,Fly91,Fly91,342350.0,79.9,True,2025-26,HANDBOOK_2025-26.docx
+2025-26,Flybig,Flybig,7268.0,24.4,True,2025-26,HANDBOOK_2025-26.docx
+2025-26,IndiGo,IndiGo,106786148.0,85.6,True,2025-26,HANDBOOK_2025-26.docx
+2025-26,IndiaOne Air,IndiaOne Air,30239.0,72.3,True,2025-26,HANDBOOK_2025-26.docx
+2025-26,SpiceJet,SpiceJet,4962484.0,85.7,True,2025-26,HANDBOOK_2025-26.docx
+2025-26,Star Air,Star Air,909937.0,74.0,True,2025-26,HANDBOOK_2025-26.docx
+2025-26,Vistara,Air India Group,,,True,2025-26,HANDBOOK_2025-26.docx

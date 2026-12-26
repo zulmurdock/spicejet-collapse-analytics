@@ -1,0 +1,17 @@
+# secrets and local config
+.env
+# raw and generated data (do not commit source PDFs or big outputs)
+data/raw/*/*
+!data/raw/*/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+# python / tooling
+__pycache__/
+.venv/
+.pytest_cache/
+*.duckdb
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+logs/
+data/interim/

@@ -1,0 +1,54 @@
+{
+  "name": "Runway Night",
+  "dataColors": ["#E5383B", "#4C7DFF", "#F2B84B", "#2EC4B6", "#8A97AE", "#B388FF", "#FF8FA3", "#7BD389"],
+  "background": "#121B2E",
+  "foreground": "#E8EEF9",
+  "tableAccent": "#E5383B",
+  "good": "#2EC4B6",
+  "neutral": "#F2B84B",
+  "bad": "#E5383B",
+  "maximum": "#E5383B",
+  "center": "#F2B84B",
+  "minimum": "#2EC4B6",
+  "textClasses": {
+    "callout": { "fontSize": 32, "fontFace": "Segoe UI Semibold", "color": "#FFFFFF" },
+    "title": { "fontSize": 13, "fontFace": "Segoe UI Semibold", "color": "#E8EEF9" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#E8EEF9" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#9FB0CC" }
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#0B1220" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#070C16" } }, "transparency": 0 }]
+      }
+    },
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#121B2E" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#22304D" } }, "radius": 10 }],
+        "title": [{
+          "show": true,
+          "fontColor": { "solid": { "color": "#E8EEF9" } },
+          "fontSize": 13,
+          "fontFamily": "Segoe UI Semibold",
+          "alignment": "left"
+        }],
+        "categoryAxis": [{
+          "labelColor": { "solid": { "color": "#9FB0CC" } },
+          "fontSize": 10,
+          "gridlineShow": false
+        }],
+        "valueAxis": [{
+          "labelColor": { "solid": { "color": "#9FB0CC" } },
+          "fontSize": 10,
+          "gridlineColor": { "solid": { "color": "#22304D" } }
+        }],
+        "legend": [{
+          "labelColor": { "solid": { "color": "#C9D5EA" } },
+          "fontSize": 10
+        }]
+      }
+    }
+  }
+}

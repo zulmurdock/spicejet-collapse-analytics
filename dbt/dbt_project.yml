@@ -1,0 +1,22 @@
+name: spicejet
+version: "1.0.0"
+config-version: 2
+profile: spicejet          # must match the name at the top of profiles.yml
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+models:
+  spicejet:
+    staging:
+      +materialized: view      # cheap: just a saved query
+      +schema: staging
+    marts:
+      +materialized: table     # stored result, fast for Power BI
+      +schema: marts
+
+seeds:
+  spicejet:
+    +schema: staging
