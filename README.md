@@ -47,6 +47,21 @@ The pipeline reconciles independent sources: DGCA PDF passengers vs SpiceJet's o
 about 1,600 passengers over 34 months), DGCA Handbook annual totals vs the sum of monthly figures
 (within 0.01%), balance sheet identity, and quarterly vs annual profit.
 
+## Data sources
+
+All inputs are public. Source files are not committed; download them and place them
+in the folders below (see data/README.md).
+
+| Folder | Source | How to get it |
+|---|---|---|
+| data/raw/dgca_monthly/ | DGCA monthly domestic traffic reports | dgca.gov.in > Data & Reports > Aviation Data and Statistics > Air Transport > Domestic Air Transport > Monthly Statistics. Download one PDF per month (Jan 2024 to Oct 2026) and rename to dgca_traffic_YYYY_MM.pdf. |
+| data/raw/handbooks/ | DGCA Handbook on Civil Aviation Statistics | Same section: Air Transport > Civil Aviation Statistics - Handbook. Files used: 2022-23, 2023-24, 2024-25, 2025-26. |
+| data/raw/screener/ | SpiceJet financial statements (annual and quarterly, consolidated) | screener.in/company/SPICEJET/consolidated/ > "Export to Excel". Save as SpiceJet.xlsx. |
+| data/raw/spicejet_monthly/ | SpiceJet monthly traffic and operating statistics (scheduled domestic services), one workbook per year, published by DGCA | dgca.gov.in > Data & Reports > Aviation Data and Statistics > Air Transport > Domestic Air Transport > Monthly Statistics. Open each year (2024, 2025, 2026), select SpiceJet, download the workbook, and save as spicejet24.xlsx, spicejet25.xlsx and spicejet26.xlsx. |
+The pipeline checks that the month printed inside each PDF matches the month in its filename,
+so a wrongly named file is caught.
+
+
 ## Known limitations
 
 * DGCA publishes no industry-wide on-time figure. `otp_pct_weighted` is a passenger-weighted proxy.
