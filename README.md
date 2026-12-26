@@ -1,5 +1,7 @@
 # SpiceJet: anatomy of a collapse
 
+![tests](https://github.com/zulmurdock/spicejet-collapse-analytics/actions/workflows/test.yml/badge.svg)
+
 **An end-to-end data project: PDFs to Python to Snowflake to dbt to Power BI.**
 
 In January 2024, SpiceJet carried **7.40 lakh passengers a month**. By October 2026 it carried **1.39 lakh**.
