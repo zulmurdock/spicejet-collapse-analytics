@@ -164,4 +164,4 @@ data/           where the raw files go (see data/README.md)
 
 ---
 
-**Mohammadzulnoon Attar** · Sangli, Maharashtra · [GitHub](https://github.com/zulmurdock) · [LinkedIn]([ADD-YOUR-LINKEDIN-URL](https://www.linkedin.com/in/zulnoonattar)
+**Mohammadzulnoon Attar** · Sangli, Maharashtra · [GitHub](https://github.com/zulmurdock) · [LinkedIn](https://www.linkedin.com/in/zulnoonattar)
