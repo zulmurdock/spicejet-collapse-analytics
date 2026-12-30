@@ -25,6 +25,9 @@ This project asks what the public data can and cannot say about how that happene
 
 ---
 
+[![Architecture diagram of zulmurdock/spicejet-collapse-analytics](https://gitdiagram.com/zulmurdock/spicejet-collapse-analytics/diagram.png)](https://gitdiagram.com/zulmurdock/spicejet-collapse-analytics?utm_source=readme&utm_medium=picture)
+
+---
 ## The dashboard
 
 Four Power BI pages. Each chart title says what to notice.
